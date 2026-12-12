@@ -4,11 +4,24 @@ import os
 import re
 import time
 import unicodedata
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 import requests
 
 API_URL = "https://api.wegoout.com.br/api/events?future=true&page=1&perPage=9999"
+# Busca pública que o próprio site da Ingresse usa (sem chave). Não é documentada: pode mudar.
+INGRESSE_URL = "https://event-search.ingresse.com/1"
+TZ = ZoneInfo("America/Sao_Paulo")
+
+# Produtoras da Ingresse que entram sempre (se estiverem nas cidades do radar)
+PRODUTORES_INGRESSE = {
+    1610377: "Grupo Laroc (Ame Club, Laroc Valinhos, Laroc Guarujá)",
+}
+# Categorias da Ingresse que contam como eletrônica (nome sem acento, minúsculo)
+CATEGORIAS_ELETRONICA = {"musica eletronica", "club", "eletronica", "techno", "house"}
+# Casas que entram sempre, mesmo sem categoria (trecho do nome do local, sem acento)
+CASAS_ALVO = {"ame club", "laroc", "d-edge", "club415", "high club", "crema club", "komplexo tempo", "templo"}
 
 # Cidades no radar (sem acento e em minúsculo)
 CIDADES_ALVO = {
@@ -197,56 +210,237 @@ def enviar_telegram(mensagem: str) -> bool:
     return False
 
 
-def gerar_ics(eventos: list, todos: list):
+
+# ---------------------------------------------------------------------------
+# Modelo comum: cada fonte vira uma lista de "rolês" com o mesmo formato
+# ---------------------------------------------------------------------------
+
+def _novo_role(**kw):
+    role = {
+        "uid": "", "ids": [], "nome": "", "ocorrencias": [], "local_nome": "", "cidade": "",
+        "local_completo": "", "lineup": [], "cupom": None, "links": [], "data_ref": None,
+        "fonte": "", "chaves_link": set(),
+    }
+    role.update(kw)
+    return role
+
+
+def _chaves_ingresse_no_link(link: str):
+    """Extrai do link de ingresso o que identifica um evento da Ingresse (slug ou uuid do carrinho)."""
+    if not link or "ingresse" not in link:
+        return set()
+    chaves = set()
+    m = re.search(r"cart\.ingresse\.com/([0-9a-f-]{36})", link)
+    if m:
+        chaves.add(m.group(1))
+    m = re.search(r"ingresse\.com/(?:event/)?([a-z0-9][a-z0-9-]+)/?", link)
+    if m and m.group(1) not in {"tickets", "event"}:
+        chaves.add(m.group(1))
+    m = re.search(r"/event/(\d+)", link)
+    if m:
+        chaves.add(m.group(1))
+    return chaves
+
+
+def roles_wegoout(eventos):
+    roles = []
+    for ev in eventos:
+        occ = ocorrencias(ev, eventos)
+        if not occ:
+            continue  # guarda-chuva (ex.: Templo Rio temporada)
+        loc = ev.get("location") or {}
+        local_nome = (loc.get("name") or "").strip()
+        cidade = ((loc.get("city") or {}).get("name") or "").strip()
+        estado = (((loc.get("city") or {}).get("state") or {}).get("abbr") or "").strip()
+        partes = [local_nome, (loc.get("address") or "").strip(), (loc.get("neighborhood") or "").strip(), cidade, estado]
+        slug = ev.get("slug", "")
+        link_wgo = f"https://wegoout.com.br/eventos/{slug}" if slug else ""
+        link_ingresso = ev.get("tickets_link") or link_wgo
+        links = [("Ingressos", link_ingresso)] if link_ingresso else []
+        if link_wgo and link_wgo != link_ingresso:
+            links.append(("Detalhes", link_wgo))
+        roles.append(_novo_role(
+            uid=f"wegoout-{ev['id']}",
+            ids=[ev["id"]],  # ids do WeGoOut continuam numéricos no vistos.json
+            nome=ev.get("name") or "Evento sem nome",
+            ocorrencias=occ,
+            local_nome=local_nome,
+            cidade=cidade,
+            local_completo=", ".join(p for p in partes if p),
+            lineup=[a.get("name") for a in (ev.get("artists") or []) if a.get("name")],
+            cupom=ev.get("coupon_code"),
+            links=links,
+            fonte="WeGoOut",
+            chaves_link=_chaves_ingresse_no_link(ev.get("tickets_link") or ""),
+        ))
+    return roles
+
+
+def buscar_ingresse():
+    """Baixa todos os eventos futuros da busca pública da Ingresse (são poucas centenas no Brasil todo)."""
+    eventos, offset, tamanho = [], 0, 50
+    for _ in range(60):  # trava de segurança: no máximo 3000 eventos
+        r = requests.get(
+            INGRESSE_URL,
+            params={"size": tamanho, "offset": offset, "from": "now-6h", "orderBy": "sessions.dateTime"},
+            timeout=30,
+        )
+        r.raise_for_status()
+        dados = r.json().get("data") or {}
+        hits = [h.get("_source") or {} for h in dados.get("hits") or []]
+        eventos.extend(hits)
+        offset += len(hits)
+        if not hits or offset >= (dados.get("total") or 0):
+            break
+        time.sleep(0.5)
+    return eventos
+
+
+def _eh_eletronica_ingresse(ev, casas_wegoout):
+    if ev.get("producerId") in PRODUTORES_INGRESSE:
+        return True
+    cats = {normalizar(c.get("name") or "") for c in ev.get("categories") or []}
+    if cats & CATEGORIAS_ELETRONICA:
+        return True
+    local = normalizar((ev.get("place") or {}).get("name") or "")
+    if any(casa in local for casa in CASAS_ALVO):
+        return True
+    # Casa que o WeGoOut já divulga = casa de eletrônica
+    return bool(local) and local in casas_wegoout
+
+
+def roles_ingresse(eventos, casas_wegoout):
+    hoje = datetime.now(TZ).date()
+    roles = []
+    for ev in eventos:
+        place = ev.get("place") or {}
+        cidade = (place.get("city") or "").strip()
+        if normalizar(cidade) not in CIDADES_ALVO:
+            continue
+        if not _eh_eletronica_ingresse(ev, casas_wegoout):
+            continue
+        status = normalizar((ev.get("status") or {}).get("name") or "published")
+        if status not in {"published", "publicado"}:
+            continue
+        try:
+            tz = ZoneInfo(ev.get("timezone") or "America/Sao_Paulo")
+        except Exception:
+            tz = TZ
+        dias = set()
+        for s in ev.get("sessions") or []:
+            if normalizar(s.get("status") or "") in {"finished", "cancelled", "canceled"}:
+                continue
+            try:
+                dt = datetime.fromisoformat((s.get("dateTime") or "").replace("Z", "+00:00"))
+            except ValueError:
+                continue
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            d = dt.astimezone(tz).date()
+            if d >= hoje:
+                dias.add(d)
+        if not dias:
+            continue
+        dias = sorted(dias)
+        if len(dias) == 1:
+            occ = [(dias[0], dias[0] + timedelta(days=1), "", "")]
+        else:
+            occ = [(d, d + timedelta(days=1), f" ({d.strftime('%d/%m')})", f"-{d.strftime('%Y%m%d')}") for d in dias]
+        slug = ev.get("slug") or ""
+        link = (ev.get("attributes") or {}).get("externalLink") or (f"https://www.ingresse.com/{slug}" if slug else "")
+        chaves = {slug, str(ev.get("id"))} | _chaves_ingresse_no_link(link)
+        chaves.discard("")
+        partes = [place.get("name"), place.get("street"), cidade, place.get("state")]
+        roles.append(_novo_role(
+            uid=f"ingresse-{ev['id']}",
+            ids=[f"ing-{ev['id']}"],
+            nome=ev.get("title") or "Evento sem nome",
+            ocorrencias=occ,
+            local_nome=(place.get("name") or "").strip(),
+            cidade=cidade,
+            local_completo=", ".join(str(p).strip() for p in partes if p),
+            links=[("Ingressos (Ingresse)", link)] if link else [],
+            fonte="Ingresse",
+            chaves_link=chaves,
+        ))
+    return roles
+
+
+PALAVRAS_GENERICAS = {
+    "club", "clube", "apresenta", "ingressos", "desconto", "com", "festa", "the", "and", "no", "na", "em",
+    "de", "do", "da", "sp", "rj", "bh", "rio", "sao", "paulo", "janeiro", "2026", "2027", "2028", "live",
+    "feat", "mais", "open", "air", "edicao", "noite", "night",
+}
+
+
+def _tokens(texto):
+    return {t for t in re.findall(r"[a-z0-9]{3,}", normalizar(texto)) if t not in PALAVRAS_GENERICAS}
+
+
+def mesmo_role(a, b):
+    """WeGoOut x Ingresse: mesmo evento? Primeiro pelo link de ingresso; senão por dia + cidade + nome/local parecido."""
+    if a["chaves_link"] & b["chaves_link"]:
+        return True
+    dias_a = {o[0] for o in a["ocorrencias"]}
+    dias_b = {o[0] for o in b["ocorrencias"]}
+    if not dias_a & dias_b or normalizar(a["cidade"]) != normalizar(b["cidade"]):
+        return False
+    local_igual = bool(_tokens(a["local_nome"]) & _tokens(b["local_nome"]))
+    nome_igual = len(_tokens(a["nome"]) & _tokens(b["nome"])) >= 1
+    return local_igual and nome_igual
+
+
+def juntar(wgo, ing):
+    """Une as fontes. Quando bate, fica o rolê do WeGoOut (tem cupom e line-up)
+    com as datas da Ingresse (sessões reais, dia a dia) e o link dela."""
+    resultado = list(wgo)
+    for r in ing:
+        par = next((w for w in wgo if mesmo_role(w, r)), None)
+        if par is None:
+            resultado.append(r)
+            continue
+        par["ids"] = par["ids"] + r["ids"]
+        par["ocorrencias"] = r["ocorrencias"]
+        if not any("ingresse" in (l or "") for _, l in par["links"]):
+            par["links"] = par["links"] + r["links"]
+        par["fonte"] = "WeGoOut + Ingresse"
+    return resultado
+
+
+# ---------------------------------------------------------------------------
+# Saídas: agenda.ics e Telegram
+# ---------------------------------------------------------------------------
+
+def gerar_ics(roles: list):
     os.makedirs(os.path.dirname(ICS_FILE), exist_ok=True)
     linhas = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
-        "PRODID:-//Radar Eletronica//WeGoOut//PT-BR",
+        "PRODID:-//Radar Eletronica//WeGoOut+Ingresse//PT-BR",
         "X-WR-CALNAME:Radar Eletrônica",
         "X-WR-TIMEZONE:America/Sao_Paulo",
     ]
-
     agora_utc = datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
 
-    for ev in eventos:
-        ev_id = ev["id"]
-        nome = ev.get("name", "Evento sem nome")
-        slug = ev.get("slug", "")
-        link_wgo = f"https://wegoout.com.br/eventos/{slug}" if slug else ""
-        link_ingresso = ev.get("tickets_link") or link_wgo
-        cupom = ev.get("coupon_code")
+    for r in sorted(roles, key=lambda x: (x["ocorrencias"][0][0], x["nome"])):
+        desc = []
+        if r["lineup"]:
+            desc.append("Line-up: " + ", ".join(r["lineup"]))
+        if r["cupom"]:
+            desc.append(f"Cupom We Go Out: {r['cupom']}")
+        desc.extend(f"{rot}: {link}" for rot, link in r["links"])
+        desc.append(f"Fonte: {r['fonte']}")
 
-        loc = ev.get("location") or {}
-        local_nome = (loc.get("name") or "").strip()
-        endereco = (loc.get("address") or "").strip()
-        bairro = (loc.get("neighborhood") or "").strip()
-        cidade = ((loc.get("city") or {}).get("name") or "").strip()
-        estado = (((loc.get("city") or {}).get("state") or {}).get("abbr") or "").strip()
-        local_completo = ", ".join(p for p in [local_nome, endereco, bairro, cidade, estado] if p)
-
-        desc_partes = []
-        if ev.get("artists"):
-            nomes_artistas = [a.get("name", "") for a in ev["artists"] if a.get("name")]
-            if nomes_artistas:
-                desc_partes.append("Line-up: " + ", ".join(nomes_artistas))
-        if cupom:
-            desc_partes.append(f"Cupom We Go Out: {cupom}")
-        if link_ingresso:
-            desc_partes.append(f"Ingressos: {link_ingresso}")
-        if link_wgo and link_wgo != link_ingresso:
-            desc_partes.append(f"Detalhes: {link_wgo}")
-
-        for d_ini, d_fim, sufixo, uid_sufixo in ocorrencias(ev, todos):
+        for d_ini, d_fim, sufixo, uid_sufixo in r["ocorrencias"]:
             linhas.extend([
                 "BEGIN:VEVENT",
-                f"UID:wegoout-{ev_id}{uid_sufixo}@radar-eletronica",
+                f"UID:{r['uid']}{uid_sufixo}@radar-eletronica",
                 f"DTSTAMP:{agora_utc}",
                 f"DTSTART;VALUE=DATE:{d_ini.strftime('%Y%m%d')}",
                 f"DTEND;VALUE=DATE:{d_fim.strftime('%Y%m%d')}",
-                f"SUMMARY:{escapar_ics(nome + sufixo)}",
-                f"LOCATION:{escapar_ics(local_completo)}",
-                f"DESCRIPTION:{escapar_ics(chr(10).join(desc_partes))}",
+                f"SUMMARY:{escapar_ics(r['nome'] + sufixo)}",
+                f"LOCATION:{escapar_ics(r['local_completo'])}",
+                f"DESCRIPTION:{escapar_ics(chr(10).join(desc))}",
                 "END:VEVENT",
             ])
 
@@ -255,22 +449,21 @@ def gerar_ics(eventos: list, todos: list):
         f.write("\r\n".join(dobrar_linha_ics(l) for l in linhas) + "\r\n")
 
 
-def mensagem_novo(ev, occ):
+def mensagem_novo(r):
     e = html.escape
-    loc = ev.get("location") or {}
-    local_nome = loc.get("name") or "Local a confirmar"
-    cidade = (loc.get("city") or {}).get("name", "")
+    occ = r["ocorrencias"]
     datas = ", ".join(o[0].strftime("%d/%m/%Y") for o in occ)
     if len(occ) == 1 and occ[0][2]:  # temporada
         datas += occ[0][2]
-    link = ev.get("tickets_link") or f"https://wegoout.com.br/eventos/{ev.get('slug', '')}"
-    cupom = f"\n🎟️ Cupom: <code>{e(ev['coupon_code'])}</code>" if ev.get("coupon_code") else ""
+    link = r["links"][0][1] if r["links"] else ""
+    cupom = f"\n🎟️ Cupom: <code>{e(r['cupom'])}</code>" if r["cupom"] else ""
     return (
         f"🚨 <b>Novo rolê no radar!</b>\n\n"
-        f"🎵 <b>{e(ev.get('name', 'Evento sem nome'))}</b>\n"
+        f"🎵 <b>{e(r['nome'])}</b>\n"
         f"📅 {e(datas)}\n"
-        f"📍 {e(local_nome)} — {e(cidade)}{cupom}\n"
-        f"🔗 {e(link)}"
+        f"📍 {e(r['local_nome'] or 'Local a confirmar')} — {e(r['cidade'])}{cupom}\n"
+        f"🔗 {e(link)}\n"
+        f"<i>via {e(r['fonte'])}</i>"
     )
 
 
@@ -278,44 +471,73 @@ def main():
     resp = requests.get(API_URL, timeout=30)
     resp.raise_for_status()
     todos = resp.json().get("data", [])
-
     filtrados = [
         ev for ev in todos
         if normalizar(((ev.get("location") or {}).get("city") or {}).get("name", "")) in CIDADES_ALVO
     ]
+    wgo = roles_wegoout(filtrados)
 
-    gerar_ics(filtrados, filtrados)
+    # Ingresse é complementar: se falhar, o radar segue só com o WeGoOut
+    ing, ingresse_ok = [], False
+    try:
+        casas_wegoout = {normalizar((ev.get("location") or {}).get("name") or "") for ev in todos}
+        casas_wegoout.discard("")
+        ing = roles_ingresse(buscar_ingresse(), casas_wegoout)
+        ingresse_ok = True
+    except Exception as e:
+        print(f"Ingresse indisponível, seguindo só com WeGoOut: {e}")
+
+    roles = juntar(wgo, ing)
+    gerar_ics(roles)
 
     primeira_vez = not os.path.exists(VISTOS_FILE)
-    if primeira_vez:
-        vistos = set()
-    else:
+    vistos = set()
+    if not primeira_vez:
         with open(VISTOS_FILE, "r", encoding="utf-8") as f:
             vistos = set(json.load(f))
 
-    novos = [ev for ev in filtrados if ev["id"] not in vistos]
+    # Primeira vez de cada fonte: carrega tudo em silêncio, sem disparar uma enxurrada de avisos
+    fonte_nova_ingresse = ingresse_ok and not any(str(v).startswith("ing-") for v in vistos)
+
+    novos = [r for r in roles if not any(i in vistos for i in r["ids"])]
 
     if primeira_vez:
         enviar_telegram(
             f"🎧 <b>Radar Eletrônica ativado!</b>\n"
-            f"Carreguei {len(filtrados)} eventos futuros na agenda.\n"
+            f"Carreguei {len(roles)} rolês futuros na agenda.\n"
             f"A partir de amanhã, aviso aqui só o que entrar de novo."
         )
-        vistos.update(ev["id"] for ev in filtrados)
+        for r in roles:
+            vistos.update(r["ids"])
+        if ingresse_ok:
+            vistos.add("ing-carga-inicial")
     else:
-        for ev in novos:
-            occ = ocorrencias(ev, filtrados)
-            if not occ:
-                vistos.add(ev["id"])  # guarda-chuva sem dia próprio: não avisa
-                continue
-            if enviar_telegram(mensagem_novo(ev, occ)):
-                vistos.add(ev["id"])  # só marca como visto o que chegou de verdade
+        avisar = []
+        for r in roles:
+            ja_visto = any(i in vistos for i in r["ids"])
+            if ja_visto:
+                vistos.update(r["ids"])  # ex.: rolê já avisado pelo WeGoOut que agora também bateu na Ingresse
+            elif fonte_nova_ingresse and all(str(i).startswith("ing-") for i in r["ids"]):
+                vistos.update(r["ids"])  # carga inicial da Ingresse: silencioso
+            else:
+                avisar.append(r)
+        if fonte_nova_ingresse:
+            vistos.add("ing-carga-inicial")  # marca que a Ingresse já foi carregada uma vez
+            so_ingresse = sum(1 for r in roles if all(str(i).startswith("ing-") for i in r["ids"]))
+            enviar_telegram(
+                f"🎫 <b>Ingresse adicionada ao radar!</b>\n"
+                f"Entraram {so_ingresse} rolês que o WeGoOut não tinha. "
+                f"Daqui pra frente aviso os novos das duas fontes."
+            )
+        for r in avisar:
+            if enviar_telegram(mensagem_novo(r)):
+                vistos.update(r["ids"])  # só marca como visto o que chegou de verdade
             time.sleep(1)
 
     with open(VISTOS_FILE, "w", encoding="utf-8") as f:
-        json.dump(sorted(vistos), f, indent=2)
+        json.dump(sorted(vistos, key=lambda v: (isinstance(v, str), str(v).zfill(12))), f, indent=2)
 
-    print(f"Concluído: {len(filtrados)} eventos no radar, {len(novos)} novos.")
+    print(f"Concluído: {len(roles)} rolês ({len(wgo)} WeGoOut, {len(ing)} Ingresse antes de juntar), {len(novos)} novos.")
 
 
 if __name__ == "__main__":
