@@ -19,6 +19,7 @@ PRODUTORES_INGRESSE = {
     1610377: "Grupo Laroc (Ame Club, Laroc Valinhos, Laroc Guarujá)",
     887824: "Entourage Live (Só Track Boa, Kobosil com ARCA)",
     1967350: "BOMA",
+    688645: "M.E.G.A. (conta que vendeu o M.E.G.A apresenta Maddix)",
 }
 # Categorias da Ingresse que contam como eletrônica (nome sem acento, minúsculo)
 CATEGORIAS_ELETRONICA = {"musica eletronica", "club", "eletronica", "techno", "house"}
