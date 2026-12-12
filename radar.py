@@ -17,11 +17,21 @@ TZ = ZoneInfo("America/Sao_Paulo")
 # Produtoras da Ingresse que entram sempre (se estiverem nas cidades do radar)
 PRODUTORES_INGRESSE = {
     1610377: "Grupo Laroc (Ame Club, Laroc Valinhos, Laroc Guarujá)",
+    887824: "Entourage Live (Só Track Boa, Kobosil com ARCA)",
+    1967350: "BOMA",
 }
 # Categorias da Ingresse que contam como eletrônica (nome sem acento, minúsculo)
 CATEGORIAS_ELETRONICA = {"musica eletronica", "club", "eletronica", "techno", "house"}
 # Casas que entram sempre, mesmo sem categoria (trecho do nome do local, sem acento)
-CASAS_ALVO = {"ame club", "laroc", "d-edge", "club415", "high club", "crema club", "komplexo tempo", "templo"}
+CASAS_ALVO = {"ame club", "laroc", "d-edge", "club415", "high club", "crema club", "komplexo tempo", "templo", "arca"}
+# Marcas de festa que entram pelo nome do evento, venha da produtora que vier (regex, sem acento)
+MARCAS_ALVO = [
+    r"\bpiknic\b",                       # Piknic Électronik (Varanda)
+    r"\berror+\b",                       # ERRORR (Ruback / Dubdogz)
+    r"m\.e\.g\.a|make edm great again",  # M.E.G.A.
+    r"\bboma\b",
+    r"so track boa",
+]
 
 # Cidades no radar (sem acento e em minúsculo)
 CIDADES_ALVO = {
@@ -302,8 +312,11 @@ def _eh_eletronica_ingresse(ev, casas_wegoout):
     cats = {normalizar(c.get("name") or "") for c in ev.get("categories") or []}
     if cats & CATEGORIAS_ELETRONICA:
         return True
+    titulo = normalizar(ev.get("title") or "")
+    if any(re.search(p, titulo) for p in MARCAS_ALVO):
+        return True
     local = normalizar((ev.get("place") or {}).get("name") or "")
-    if any(casa in local for casa in CASAS_ALVO):
+    if any(re.search(r"\b" + re.escape(casa) + r"\b", local) for casa in CASAS_ALVO):
         return True
     # Casa que o WeGoOut já divulga = casa de eletrônica
     return bool(local) and local in casas_wegoout
