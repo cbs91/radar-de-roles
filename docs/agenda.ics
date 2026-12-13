@@ -1,681 +1,2546 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Radar Eletronica//WeGoOut//PT-BR
+PRODID:-//Radar Eletronica//WeGoOut+Ingresse//PT-BR
 X-WR-CALNAME:Radar Eletrônica
 X-WR-TIMEZONE:America/Sao_Paulo
 BEGIN:VEVENT
-UID:wegoout-1983@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:ingresse-110769@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Spektrum no Club415 - Ingressos e mais
-LOCATION:Club415\, Rua Star\, 415\, Jardim Canada\, Nova Lima\, MG
-DESCRIPTION:Line-up: Vini Vici\, Astrix\, Captain Hook\, Vermont\, Wrecked Machines\, Klipsun\nIngressos: https://www.sympla.com.br/evento/spektrum-no-club415/3609215?afid=114365\nDetalhes: https://wegoout.com.br/eventos/spektrum-club415
+SUMMARY:12.12 | HIGH CLUB | I LOVE TRIBAL | SÃO PAULO | TNW
+LOCATION:High Club\, Rua João Rudge\, 115\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-104@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:ingresse-110484@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:TodayLand SP 2026 - Ingressos com desconto
-LOCATION:Komplexo Tempo\, Av. Henry Ford\, 511\, Parque da Mooca\, São Paulo\, SP
-DESCRIPTION:Line-up: Wade\, Classmatic\, Ashibah\, Victor Lou\, Viot\, Curol\nIngressos: https://bit.ly/todayland26\nDetalhes: https://wegoout.com.br/eventos/todayland-sp
+SUMMARY:Crema Club 12.12
+LOCATION:R. Cristóvão Gonçalves\, 84\, Rua Cristóvão Gonçalves\, 84\,
+  São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/bed7eb36-9160-4154-bcf6-617dc6c908de/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-1564@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:ingresse-110339@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Innersounds no D-Edge Rio - Ingressos com desconto
-LOCATION:D-Edge Rio\, Av. Rodrigues Alves\, 293\, Saúde\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Mary Mesk\, HELOAH\, Tonaco\nIngressos: https://cart.ingresse.com/b4dac1e6-d104-4332-b9c3-3ea9de80abe6/tickets?cod=wegoout\nDetalhes: https://wegoout.com.br/eventos/innersounds-d-edge-rio
+SUMMARY:D-EDGE RIO APRESENTA INNERSOUNDS
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/b4dac1e6-d104-4332-b9c3-3ea9de80abe6/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-2050@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:ingresse-110767@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Sergio Saffe no D-Edge SP - Ingressos com desconto
-LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, SP
-DESCRIPTION:Line-up: Malive\, N.A.S.S.I\nIngressos: https://embedstore.ingresse.com/tickets/www.ingresse.com/event/110767?passkey=wegoout\nDetalhes: https://wegoout.com.br/eventos/sergio-saffe-d-edge-sp
+SUMMARY:NAVE D-EDGE SP pres.: AFONSO CARAVAGGIO. MALIVE. FLOR // P2: SERGIO
+  SAFFE. DO SANTOS // LOUNGE: N.A.S.S.I
+LOCATION:D-Edge\, Avenida Mário de Andrade\, 141\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-104752@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:TodayLand :: Nexus :: São Paulo
+LOCATION:KOMPLEXO TEMPO\, Avenida Henry Ford\, 511\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/80190c43-ea53-4da2-9c7c-d81ed081c391/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110843@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Crema Club apresenta: Era House Que Me Faltava! 13.12
+LOCATION:Crema Club\, Rua Cristóvão Gonçalves\, 84\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/7c535059-47cd-430f-9e09-1eeead1cfad1/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1201@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Diogo Accioly no Dedge-SP - Ingressos com desconto
-LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://embedstore.ingresse.com/tickets/www.ingresse.com/event/110763?passkey=wegoout\nDetalhes: https://wegoout.com.br/eventos/d-edge-superafter-diogo-accioly
+LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, 
+ SP
+DESCRIPTION:Ingressos: https://embedstore.ingresse.com/tickets/www.ingresse
+ .com/event/110763?passkey=wegoout\nDetalhes: https://wegoout.com.br/evento
+ s/d-edge-superafter-diogo-accioly\nFonte: WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110953@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:PAGODE DO PRINCIPE NO PRAINHA CLUB
+LOCATION:Prainha Club\, Rua Caroen\, 171\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1948@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Wade no CAOS Campinas - Ingressos com desconto
-LOCATION:CAOS\, Rua Luiz Otávio\, 2995\, Parque Rural Fazenda Santa Cândida\, Campinas\, SP
-DESCRIPTION:Ingressos: https://ticketimediato.com/product/details/caos-apresenta-wade.html?productId=14672&coSellerId=678ddedc-11f0-45ec-9121-9655e23d8c9d\nDetalhes: https://wegoout.com.br/eventos/wade-caos-campinas
+LOCATION:CAOS\, Rua Luiz Otávio\, 2995\, Parque Rural Fazenda Santa Cândi
+ da\, Campinas\, SP
+DESCRIPTION:Ingressos: https://ticketimediato.com/product/details/caos-apre
+ senta-wade.html?productId=14672&coSellerId=678ddedc-11f0-45ec-9121-9655e23
+ d8c9d\nDetalhes: https://wegoout.com.br/eventos/wade-caos-campinas\nFonte:
+  WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110844@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:PASSATEMPO
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1073@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:D-Edge Moving by Technera Memes - Ingressos com desconto
-LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, SP
-DESCRIPTION:Line-up: CERES\nIngressos: https://embedstore.ingresse.com/tickets/www.ingresse.com/event/110758?passkey=wegoout\nDetalhes: https://wegoout.com.br/eventos/d-edge-moving-technera-memes
+LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, 
+ SP
+DESCRIPTION:Line-up: CERES\nIngressos: https://embedstore.ingresse.com/tick
+ ets/www.ingresse.com/event/110758?passkey=wegoout\nDetalhes: https://wegoo
+ ut.com.br/eventos/d-edge-moving-technera-memes\nFonte: WeGoOut + Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-2057@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:MC Jacaré no Caos Campinas - Ingressos com desconto
-LOCATION:CAOS\, Rua Luiz Otávio\, 2995\, Parque Rural Fazenda Santa Cândida\, Campinas\, SP
-DESCRIPTION:Ingressos: https://ticketimediato.com/product/details/caos-apresenta-mc-jacare.html?eventId=17517&coSellerId=02e99270-ffb8-4f77-be8a-1a0c480c96bf\nDetalhes: https://wegoout.com.br/eventos/mc-jacare-caos-campinas
-END:VEVENT
-BEGIN:VEVENT
-UID:wegoout-1964@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:HALŌ São Paulo - Ingressos com desconto
-LOCATION:Komplexo Tempo\, Av. Henry Ford\, 511\, Parque da Mooca\, São Paulo\, SP
-DESCRIPTION:Line-up: Third Party\, Matisse & Sadko\, DubVision\nIngressos: https://bit.ly/halo-sp\nDetalhes: https://wegoout.com.br/eventos/halo-sao-paulo
-END:VEVENT
-BEGIN:VEVENT
-UID:wegoout-692@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:In Da Club com Victor Ruiz no D-Edge Rio - Ingressos com desconto
-LOCATION:D-Edge Rio\, Av. Rodrigues Alves\, 293\, Saúde\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Victor Ruiz\nIngressos: https://cart.ingresse.com/a19ba1dd-ef19-4f7a-afd0-14152dfc1a33/tickets?cod=wegoout\nDetalhes: https://wegoout.com.br/eventos/d-edge-rio-in-da-club
+UID:ingresse-110886@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:ENCONTRIN DAS QUINTAS
+LOCATION:Villa Gávea\, Avenida Padre Leonel Franca\, 240\, Rio de Janeiro\
+ , RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-429@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Duarte no D-Edge SP - Ingressos com desconto
-LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, SP
-DESCRIPTION:Line-up: Duarte\nIngressos: https://embedstore.ingresse.com/tickets/www.ingresse.com/event/110762?passkey=wegoout\nDetalhes: https://wegoout.com.br/eventos/d-edge-nave-duarte
+LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, 
+ SP
+DESCRIPTION:Line-up: Duarte\nIngressos: https://embedstore.ingresse.com/tic
+ kets/www.ingresse.com/event/110762?passkey=wegoout\nDetalhes: https://wego
+ out.com.br/eventos/d-edge-nave-duarte\nFonte: WeGoOut + Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-1269@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:wegoout-1964@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:HALŌ São Paulo - Ingressos com desconto
+LOCATION:Komplexo Tempo\, Av. Henry Ford\, 511\, Parque da Mooca\, São Pau
+ lo\, SP
+DESCRIPTION:Line-up: Third Party\, Matisse & Sadko\, DubVision\nIngressos: 
+ https://bit.ly/halo-sp\nDetalhes: https://wegoout.com.br/eventos/halo-sao-
+ paulo\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-692@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:In Da Club com Victor Ruiz no D-Edge Rio - Ingressos com desconto
+LOCATION:D-Edge Rio\, Av. Rodrigues Alves\, 293\, Saúde\, Rio de Janeiro\,
+  RJ
+DESCRIPTION:Line-up: Victor Ruiz\nIngressos: https://cart.ingresse.com/a19b
+ a1dd-ef19-4f7a-afd0-14152dfc1a33/tickets?cod=wegoout\nDetalhes: https://we
+ goout.com.br/eventos/d-edge-rio-in-da-club\nFonte: WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-2057@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:MC Jacaré no Caos Campinas - Ingressos com desconto
+LOCATION:CAOS\, Rua Luiz Otávio\, 2995\, Parque Rural Fazenda Santa Cândi
+ da\, Campinas\, SP
+DESCRIPTION:Ingressos: https://ticketimediato.com/product/details/caos-apre
+ senta-mc-jacare.html?eventId=17517&coSellerId=02e99270-ffb8-4f77-be8a-1a0c
+ 480c96bf\nDetalhes: https://wegoout.com.br/eventos/mc-jacare-caos-campinas
+ \nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-2015@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:Mundo Psicodélico Festival | Ingressos com desconto
-LOCATION:Complexo Canindé\, R. Comendador Nestor Pereira\, 75\, Canindé\, São Paulo\, SP
-DESCRIPTION:Line-up: Chapeleiro\, Giorgia Angiuli\, Silver Panda\, Vini Vici\, Claudinho Brasil\, Becker\, Victor Ruiz\nIngressos: https://bit.ly/mundopsicodelico26\nDetalhes: https://wegoout.com.br/eventos/mundo-psicodelico
+SUMMARY:ANNA no Caos Campinas - Ingressos com desconto
+LOCATION:CAOS\, Rua Luiz Otávio\, 2995\, Parque Rural Fazenda Santa Cândi
+ da\, Campinas\, SP
+DESCRIPTION:Ingressos: https://ticketimediato.com/product/details/caos-apre
+ senta-anna.html?eventId=16592&coSellerId=ade9d18f-dccd-4734-9da8-bf4d48de0
+ eb4\nDetalhes: https://wegoout.com.br/eventos/anna-caos-campinas\nFonte: W
+ eGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-2051@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Antrim no D-Edge SP - Ingressos com desconto
+LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, 
+ SP
+DESCRIPTION:Line-up: Teclas\, Untold Stories\, White Sheep\nIngressos: http
+ s://embedstore.ingresse.com/tickets/www.ingresse.com/event/110768?passkey=
+ wegoout\nDetalhes: https://wegoout.com.br/eventos/antrim-no-d-edge-sp\nFon
+ te: WeGoOut + Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2028@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Beltran no Ame Club
 LOCATION:Ame Club\, Rod. Dom Pedro I\, KM 118\, Dos Lopes\, Valinhos\, SP
-DESCRIPTION:Line-up: Beltran\, Abbud\nIngressos: https://www.ingresse.com/ame-club-apresenta-beltran/\nDetalhes: https://wegoout.com.br/eventos/beltran-ame-club
+DESCRIPTION:Line-up: Beltran\, Abbud\nIngressos: https://www.ingresse.com/a
+ me-club-apresenta-beltran/\nDetalhes: https://wegoout.com.br/eventos/beltr
+ an-ame-club\nFonte: WeGoOut + Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-2015@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:ingresse-110320@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:ANNA no Caos Campinas - Ingressos com desconto
-LOCATION:CAOS\, Rua Luiz Otávio\, 2995\, Parque Rural Fazenda Santa Cândida\, Campinas\, SP
-DESCRIPTION:Ingressos: https://ticketimediato.com/product/details/caos-apresenta-anna.html?eventId=16592&coSellerId=ade9d18f-dccd-4734-9da8-bf4d48de0eb4\nDetalhes: https://wegoout.com.br/eventos/anna-caos-campinas
+SUMMARY:CHURRAS DO FIOFÓ | FESTA DO BRANCO | VILINHA DA CRIS | HIGH CLUB
+LOCATION:High Club São Paulo\, Rua João Rudge\, 115\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-2051@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:ingresse-110685@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:Antrim no D-Edge SP - Ingressos com desconto
-LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, SP
-DESCRIPTION:Line-up: Teclas\, Untold Stories\, White Sheep\nIngressos: https://embedstore.ingresse.com/tickets/www.ingresse.com/event/110768?passkey=wegoout\nDetalhes: https://wegoout.com.br/eventos/antrim-no-d-edge-sp
+SUMMARY:Crema Club - 19.12
+LOCATION:R. Cristóvão Gonçalves\, 84\, Rua Cristóvão Gonçalves\, 84\,
+  São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/cbed730a-648d-406e-9c4f-7b12fb236309/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-1507@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:wegoout-1269@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Mundo Psicodélico Festival | Ingressos com desconto
+LOCATION:Complexo Canindé\, R. Comendador Nestor Pereira\, 75\, Canindé\,
+  São Paulo\, SP
+DESCRIPTION:Line-up: Chapeleiro\, Giorgia Angiuli\, Silver Panda\, Vini Vic
+ i\, Claudinho Brasil\, Becker\, Victor Ruiz\nIngressos: https://bit.ly/mun
+ dopsicodelico26\nDetalhes: https://wegoout.com.br/eventos/mundo-psicodelic
+ o\nIngressos (Ingresse): {'name': 'external_link'\, 'value': None}\nFonte:
+  WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-111035@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pacetronik #8
+LOCATION:Crema Club\, Rua Cristóvão Gonçalves\, 84\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/6cce9009-1d75-42c7-a9d7-59c5722e61fb/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110387@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:SUMMER HITS | FESTA DE FINAL DE ANO | 19.12 | VARANDA ESTAIADA
+LOCATION:Varanda Estaiada\, Avenida Doutor Chucri Zaidan\, 155\, São Paulo
+ \, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/3a8cf645-276e-4555-a707-65325f1b4d12/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110723@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:VIOLADA RIO — ÚLTIMA EDIÇÃO DE 2026
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110537@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:Transvegana no D-Edge SP - Ingressos com desconto
-LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://embedstore.ingresse.com/tickets/www.ingresse.com/event/110765?passkey=wegoout\nDetalhes: https://wegoout.com.br/eventos/dedge-sp-transvegana
+SUMMARY:20.12 | VERTIGO | EDIÇÃO THE GRAND SPECTACLE  | HIGH CLUB SP
+LOCATION:High Club\, Rua João Rudge\, 115\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-401@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Resenha do Mumu - Ingressos com desconto
-LOCATION:Ilha Itanhangá\, Estrada da Barra da Tijuca\, 793\, Barra da Tijuca\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/resenhamumuRJ\nDetalhes: https://wegoout.com.br/eventos/resenha-do-mumu
+LOCATION:Ilha Itanhangá\, Estrada da Barra da Tijuca\, 793\, Barra da Tiju
+ ca\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos: https://bit.ly/resenhamumuRJ\nDetalhes: https://wego
+ out.com.br/eventos/resenha-do-mumu\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-1507@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Transvegana no D-Edge SP - Ingressos com desconto
+LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, 
+ SP
+DESCRIPTION:Ingressos: https://embedstore.ingresse.com/tickets/www.ingresse
+ .com/event/110765?passkey=wegoout\nDetalhes: https://wegoout.com.br/evento
+ s/dedge-sp-transvegana\nFonte: WeGoOut + Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1950@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Anyma em São Paulo 2026: ÆDEN
-LOCATION:Nubank Parque (antigo Allianz)\, Av. Francisco Matarazzo\, 1705\, Água Branca\, São Paulo\, SP
-DESCRIPTION:Line-up: Anyma\nIngressos: https://www.eventim.com.br/anyma\nDetalhes: https://wegoout.com.br/eventos/anyma-sp-aeden
+LOCATION:Nubank Parque (antigo Allianz)\, Av. Francisco Matarazzo\, 1705\, 
+ Água Branca\, São Paulo\, SP
+DESCRIPTION:Line-up: Anyma\nIngressos: https://www.eventim.com.br/anyma\nDe
+ talhes: https://wegoout.com.br/eventos/anyma-sp-aeden\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1005@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:SP Christmas - Ingressos com desconto
-LOCATION:Sonora Garden\, R. Comendador Nestor Pereira\, 33\, Canindé\, São Paulo\, SP
-DESCRIPTION:Line-up: Illusionize\, Fractall\, Rocksted\, Departamento\, D-Nox\, Gabe\, DJ Mandraks\nIngressos: https://bit.ly/spchristmas26\nDetalhes: https://wegoout.com.br/eventos/festa-sp-christmas
+LOCATION:Sonora Garden\, R. Comendador Nestor Pereira\, 33\, Canindé\, Sã
+ o Paulo\, SP
+DESCRIPTION:Line-up: Illusionize\, Fractall\, Rocksted\, Departamento\, D-N
+ ox\, Gabe\, DJ Mandraks\nIngressos: https://bit.ly/spchristmas26\nDetalhes
+ : https://wegoout.com.br/eventos/festa-sp-christmas\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2052@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Gabão no D-Edge SP - Ingressos com desconto
-LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://embedstore.ingresse.com/tickets/www.ingresse.com/event/110764?passkey=wegoout\nDetalhes: https://wegoout.com.br/eventos/gabao-d-edge-sp
+LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, 
+ SP
+DESCRIPTION:Ingressos: https://embedstore.ingresse.com/tickets/www.ingresse
+ .com/event/110764?passkey=wegoout\nDetalhes: https://wegoout.com.br/evento
+ s/gabao-d-edge-sp\nFonte: WeGoOut + Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-1942@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:ingresse-110297@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20270103
-SUMMARY:Réveillon Mar D'Paraty - Ingressos disponíveis
-LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Ashibah\nIngressos: https://bit.ly/mardparaty\nDetalhes: https://wegoout.com.br/eventos/reveillon-mar-dparaty
+DTEND;VALUE=DATE:20261227
+SUMMARY:26.12 | PRÉ- RÉVEILLON | HIGH CLUB |  SÃO PAULO
+LOCATION:High Club\, Rua João Rudge\, 115\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-965@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Patrice Baumel no D-Edge Rio - Ingressos com desconto
-LOCATION:D-Edge Rio\, Av. Rodrigues Alves\, 293\, Saúde\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Patrice Baumel\nIngressos: https://cart.ingresse.com/e49ffabd-a464-4b1b-92e6-0ad67b904bf0/tickets?cod=wegoout\nDetalhes: https://wegoout.com.br/eventos/d-edge-rio-patrice-baumel
+LOCATION:D-Edge Rio\, Av. Rodrigues Alves\, 293\, Saúde\, Rio de Janeiro\,
+  RJ
+DESCRIPTION:Line-up: Patrice Baumel\nIngressos: https://cart.ingresse.com/e
+ 49ffabd-a464-4b1b-92e6-0ad67b904bf0/tickets?cod=wegoout\nDetalhes: https:/
+ /wegoout.com.br/eventos/d-edge-rio-patrice-baumel\nFonte: WeGoOut + Ingres
+ se
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-2034@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Mita Gami no Templo Rio - Ingressos com desconto
-LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Mita Gami\, Sarah Stenzel\nIngressos: https://bit.ly/templo3012\nDetalhes: https://wegoout.com.br/eventos/templo-rio-mita-gami
+UID:wegoout-1942-20261226@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Réveillon Mar D'Paraty - Ingressos disponíveis (26/12)
+LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
+DESCRIPTION:Line-up: Ashibah\nIngressos: https://bit.ly/mardparaty\nDetalhe
+ s: https://wegoout.com.br/eventos/reveillon-mar-dparaty\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-2014@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Templo Rio - Ingressos com desconto (Temporada até 28/02)
-LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Armin Van Buuren\, Bob Moses\, Mita Gami\nIngressos: https://wegoout.com.br/eventos/templo-rio
+UID:wegoout-1942-20261227@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Réveillon Mar D'Paraty - Ingressos disponíveis (27/12)
+LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
+DESCRIPTION:Line-up: Ashibah\nIngressos: https://bit.ly/mardparaty\nDetalhe
+ s: https://wegoout.com.br/eventos/reveillon-mar-dparaty\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-1942-20261229@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Réveillon Mar D'Paraty - Ingressos disponíveis (29/12)
+LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
+DESCRIPTION:Line-up: Ashibah\nIngressos: https://bit.ly/mardparaty\nDetalhe
+ s: https://wegoout.com.br/eventos/reveillon-mar-dparaty\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-1942-20261231@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Mar D'Paraty - Ingressos disponíveis (31/12)
+LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
+DESCRIPTION:Line-up: Ashibah\nIngressos: https://bit.ly/mardparaty\nDetalhe
+ s: https://wegoout.com.br/eventos/reveillon-mar-dparaty\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-1942-20270102@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Réveillon Mar D'Paraty - Ingressos disponíveis (02/01)
+LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
+DESCRIPTION:Line-up: Ashibah\nIngressos: https://bit.ly/mardparaty\nDetalhe
+ s: https://wegoout.com.br/eventos/reveillon-mar-dparaty\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110577@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:VITINHO NO PRAINHA CLUB
+LOCATION:Prainha Club\, Rua Caroen\, 171\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-109941@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:UNDR RIO 2026
+LOCATION:MARINA DA GLORIA\, Avenida Infante Dom Henrique\, S/N\, Rio de Jan
+ eiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/2982012f-c01d-4d5c-87e2-3ba563c621ac/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2006@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Alok Rave The World RJ - Ingressos com desconto
 LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Centro\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Alok\nIngressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout.com.br/eventos/alok-rave-the-world-rj
+DESCRIPTION:Line-up: Alok\nIngressos: https://bit.ly/q2festasRJ\nDetalhes: 
+ https://wegoout.com.br/eventos/alok-rave-the-world-rj\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-311@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Réveillon Estaiada SP - Ingressos com desconto
-LOCATION:Varanda Estaiada\, Avenida Magalhães de Castro\, 6118\, Jardim Panorama\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://bit.ly/estaiada27\nDetalhes: https://wegoout.com.br/eventos/reveillon-estaiada-sp
+UID:ingresse-107924@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:CARIOCA
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-79@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Réveillon Laroc 2027 com ARTBAT
-LOCATION:Laroc Club\, Rod. Dom Pedro I\, km 118\, Bairro dos Lopes\, Valinhos\, SP
-DESCRIPTION:Ingressos: https://www.ingresse.com/laroc-reveillon-2027-feat-artbat/\nDetalhes: https://wegoout.com.br/eventos/reveillon-laroc-club
+UID:ingresse-110855@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Laroc Club apresenta: Charlotte De Witte
+LOCATION:Laroc Club\, Rodovia Dom Pedro I\, km 118\, Valinhos\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/356d6afb-5e2e-4581-8e35-f4a8cc8bbdda/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-775@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Réveillon Laroc Guarujá 2027 com Mau P
-LOCATION:Laroc Guarujá\, Rod. Ariovaldo de Almeida de Viana\, s/n\, Balneario Praia do Perequê\, Guarujá\, SP
-DESCRIPTION:Ingressos: https://www.ingresse.com/laroc-guaruja-apresenta-reveillon-2027-feat-mau-p/\nDetalhes: https://wegoout.com.br/eventos/reveillon-laroc-guaruja
+UID:wegoout-2034@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Mita Gami no Templo Rio - Ingressos com desconto
+LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Ri
+ o de Janeiro\, RJ
+DESCRIPTION:Line-up: Mita Gami\, Sarah Stenzel\nIngressos: https://bit.ly/t
+ emplo3012\nDetalhes: https://wegoout.com.br/eventos/templo-rio-mita-gami\n
+ Fonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-145@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:ingresse-110308@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Réveillon Sal - Ingressos com desconto
-LOCATION:Jockey Club Brasileiro\, Praça Santos Dumont\, 31\, Gávea\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/sal2027\nDetalhes: https://wegoout.com.br/eventos/reveillon-sal
+SUMMARY:31.12 | RÉVEILLON 2027 | A MISSA  | HIGH CLUB |  SÃO PAULO
+LOCATION:High Club\, Rua João Rudge\, 115\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-966@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:ingresse-110363@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Réveillon Tropical - Ingressos com desconto
-LOCATION:Arena Jockey\, Praça Santos Dumont\, 31\, Lagoa\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/revtropical27\nDetalhes: https://wegoout.com.br/eventos/reveillon-tropical
+SUMMARY:Reveillon Faro 2027
+LOCATION:Faro Beach Club\, Avenida Niemeyer\, 101\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/51c60b3a-3bad-4a23-aa92-785a4fefd9f2/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-81@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:ingresse-105425@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Réveillon Sampa - Ingressos com desconto
-LOCATION:Sonora Garden\, R. Comendador Nestor Pereira\, 33\, Canindé\, São Paulo\, SP
-DESCRIPTION:Line-up: Meca\nIngressos: https://bit.ly/reveillonsampa27\nDetalhes: https://wegoout.com.br/eventos/reveillon-sampa
+SUMMARY:Reveillon Magique Costa Brava RJ 2027 :: All Inclusive Premium
+LOCATION:Costa Brava Clube\, Rua Sargento José da Silva\, 3621\, Rio de Ja
+ neiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/5cd772bc-6c4e-409f-9afc-552ad29651ab/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-107758@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Rio Réveillon 2027 – Jockey Club
+LOCATION:Hipódromo da Gávea\, Praça Santos Dumont\, S/N\, Rio de Janeiro
+ \, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/83c81904-5d0d-483f-ac24-dd9ad429bb59/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-109921@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:RÉVEILLON CLUBINHO com MAZ powered by Privilège
+LOCATION:Exc Rio\, Rua Jardim Botânico\, 1011\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-103736@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon 2027 Parque Maeda
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/030360a9-d386-4a53-8d49-edd7255f6b7a/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1899@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Réveillon 415 em BH: ARTBAT no Club415 - Ingressos e mais
 LOCATION:Club415\, Rua Star\, 415\, Jardim Canada\, Nova Lima\, MG
-DESCRIPTION:Line-up: ARTBAT\, Analu\, Binaryh\, Kiko Franco\, Plastik Funk\nIngressos: https://www.sympla.com.br/reveillon-415-artbat--open-bar__3547551?afid=113927\nDetalhes: https://wegoout.com.br/eventos/reveillon-club415
+DESCRIPTION:Line-up: ARTBAT\, Analu\, Binaryh\, Kiko Franco\, Plastik Funk\
+ nIngressos: https://www.sympla.com.br/reveillon-415-artbat--open-bar__3547
+ 551?afid=113927\nDetalhes: https://wegoout.com.br/eventos/reveillon-club41
+ 5\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1954@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Réveillon Cheers 2027 - Ingressos com desconto (Temporada até 31/12)
+SUMMARY:Réveillon Cheers 2027 - Ingressos com desconto
 LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Centro\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout.com.br/eventos/reveillon-cheers
-END:VEVENT
-BEGIN:VEVENT
-UID:wegoout-932@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Réveillon Maravilha - Ingressos com desconto
-LOCATION:Museu de Arte Moderna do Rio de Janeiro\, Av. Infante Dom Henrique\, 85\, Parque do Flamengo\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/revmaravilha27\nDetalhes: https://wegoout.com.br/eventos/reveillon-maravilha-rj
-END:VEVENT
-BEGIN:VEVENT
-UID:wegoout-824@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Réveillon Niemeyer - Ingressos com desconto
-LOCATION:Hotel Nacional Rio de Janeiro\, Av. Niemeyer\, 769\, São Conrado\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/revniemeyer-27\nDetalhes: https://wegoout.com.br/eventos/reveillon-niemeyer
-END:VEVENT
-BEGIN:VEVENT
-UID:wegoout-46@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Réveillon SP Sheraton - Ingressos com desconto
-LOCATION:Sheraton WTC SP\, Av. das Nações Unidas\, Brooklin Novo\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://bit.ly/reveillonsp27\nDetalhes: https://wegoout.com.br/eventos/reveillon-sp-sheraton
-END:VEVENT
-BEGIN:VEVENT
-UID:wegoout-2005@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Réveillon Viva Mirante - Ingressos com desconto
-LOCATION:Mirante Congonhas\, Av. Washington Luís\, 6675 - 11º Rooftop\, Campo Belo\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://bit.ly/vivamirante\nDetalhes: https://wegoout.com.br/eventos/reveillon-viva-mirante
+DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
+ .com.br/eventos/reveillon-cheers\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-285@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Réveillon D-Edge 2027 - Ingressos com desconto
-LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://bit.ly/revdedge26\nDetalhes: https://wegoout.com.br/eventos/reveillon-d-edge
+LOCATION:D-Edge\, Av. Mário de Andrade\, 141\, Barra Funda\, São Paulo\, 
+ SP
+DESCRIPTION:Ingressos: https://bit.ly/revdedge26\nDetalhes: https://wegoout
+ .com.br/eventos/reveillon-d-edge\nIngressos (Ingresse): {'name': 'external
+ _link'\, 'value': 'https://cart.ingresse.com/152ac644-94d9-4351-8264-e8d1a
+ c1eeb35/tickets'}\nFonte: WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-311@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Estaiada SP - Ingressos com desconto
+LOCATION:Varanda Estaiada\, Avenida Magalhães de Castro\, 6118\, Jardim Pa
+ norama\, São Paulo\, SP
+DESCRIPTION:Ingressos: https://bit.ly/estaiada27\nDetalhes: https://wegoout
+ .com.br/eventos/reveillon-estaiada-sp\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1896@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Réveillon Guarujá - Ingressos com desconto
-LOCATION:Guarujá Golf Club\, Av. das Américas\, 545\, Praia de Pernambuco\, Guarujá\, SP
-DESCRIPTION:Ingressos: https://bit.ly/reveillonguaruja2027\nDetalhes: https://wegoout.com.br/eventos/reveillon-guaruja
+LOCATION:Guarujá Golf Club\, Av. das Américas\, 545\, Praia de Pernambuco
+ \, Guarujá\, SP
+DESCRIPTION:Ingressos: https://bit.ly/reveillonguaruja2027\nDetalhes: https
+ ://wegoout.com.br/eventos/reveillon-guaruja\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-79@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Laroc 2027 com ARTBAT
+LOCATION:Laroc Club\, Rod. Dom Pedro I\, km 118\, Bairro dos Lopes\, Valinh
+ os\, SP
+DESCRIPTION:Ingressos: https://www.ingresse.com/laroc-reveillon-2027-feat-a
+ rtbat/\nDetalhes: https://wegoout.com.br/eventos/reveillon-laroc-club\nFon
+ te: WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-775@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Laroc Guarujá 2027 com Mau P
+LOCATION:Laroc Guarujá\, Rod. Ariovaldo de Almeida de Viana\, s/n\, Balnea
+ rio Praia do Perequê\, Guarujá\, SP
+DESCRIPTION:Ingressos: https://www.ingresse.com/laroc-guaruja-apresenta-rev
+ eillon-2027-feat-mau-p/\nDetalhes: https://wegoout.com.br/eventos/reveillo
+ n-laroc-guaruja\nFonte: WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-932@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Maravilha - Ingressos com desconto
+LOCATION:Museu de Arte Moderna do Rio de Janeiro\, Av. Infante Dom Henrique
+ \, 85\, Parque do Flamengo\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos: https://bit.ly/revmaravilha27\nDetalhes: https://weg
+ oout.com.br/eventos/reveillon-maravilha-rj\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-824@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Niemeyer - Ingressos com desconto
+LOCATION:Hotel Nacional Rio de Janeiro\, Av. Niemeyer\, 769\, São Conrado\
+ , Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos: https://bit.ly/revniemeyer-27\nDetalhes: https://weg
+ oout.com.br/eventos/reveillon-niemeyer\nIngressos (Ingresse): {'name': 'ex
+ ternal_link'\, 'value': 'https://cart.ingresse.com/4eecc732-5480-45a9-92bc
+ -dc3ce89282f2/tickets'}\nFonte: WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-46@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon SP Sheraton - Ingressos com desconto
+LOCATION:Sheraton WTC SP\, Av. das Nações Unidas\, Brooklin Novo\, São P
+ aulo\, SP
+DESCRIPTION:Ingressos: https://bit.ly/reveillonsp27\nDetalhes: https://wego
+ out.com.br/eventos/reveillon-sp-sheraton\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-145@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Sal - Ingressos com desconto
+LOCATION:Jockey Club Brasileiro\, Praça Santos Dumont\, 31\, Gávea\, Rio 
+ de Janeiro\, RJ
+DESCRIPTION:Ingressos: https://bit.ly/sal2027\nDetalhes: https://wegoout.co
+ m.br/eventos/reveillon-sal\nIngressos (Ingresse): {'name': 'external_link'
+ \, 'value': 'https://cart.ingresse.com/d467c2e1-b291-48cd-a4ff-0d56fc23043
+ 8/tickets'}\nFonte: WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-81@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Sampa - Ingressos com desconto
+LOCATION:Sonora Garden\, R. Comendador Nestor Pereira\, 33\, Canindé\, Sã
+ o Paulo\, SP
+DESCRIPTION:Line-up: Meca\nIngressos: https://bit.ly/reveillonsampa27\nDeta
+ lhes: https://wegoout.com.br/eventos/reveillon-sampa\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-104694@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Seu vidal 26/27- A Fantástica Virada das Laricas!
+LOCATION:Ilha Itanhangá\, Estrada da Barra da Tijuca\, 793\, Rio de Janeir
+ o\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/572ed950-ea4d-4cc7-abc0-9e10f52f4072/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-966@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Tropical - Ingressos com desconto
+LOCATION:Arena Jockey\, Praça Santos Dumont\, 31\, Lagoa\, Rio de Janeiro\
+ , RJ
+DESCRIPTION:Ingressos: https://bit.ly/revtropical27\nDetalhes: https://wego
+ out.com.br/eventos/reveillon-tropical\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-2005@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon Viva Mirante - Ingressos com desconto
+LOCATION:Mirante Congonhas\, Av. Washington Luís\, 6675 - 11º Rooftop\, C
+ ampo Belo\, São Paulo\, SP
+DESCRIPTION:Ingressos: https://bit.ly/vivamirante\nDetalhes: https://wegoou
+ t.com.br/eventos/reveillon-viva-mirante\nIngressos (Ingresse): {'name': 'e
+ xternal_link'\, 'value': 'https://cart.ingresse.com/38ad5d76-c9cc-451f-810
+ 9-7a57226ed92a/tickets'}\nFonte: WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-105399@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Réveillon dos Encontros 2027 :: All Inclusive
+LOCATION:Rio de Janeiro\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/d8274a36-e20e-458b-9e5d-376a36cd9299/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1955@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Festa Raro RJ - Ingressos com desconto
 LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Centro\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout.com.br/eventos/festa-raro
+DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
+ .com.br/eventos/festa-raro\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270101@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (01/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270102@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (02/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270103@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (03/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270104@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (04/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270105@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (05/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270106@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (06/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270107@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (07/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270108@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (08/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270109@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (09/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270110@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (10/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270111@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (11/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270112@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (12/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270113@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (13/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270114@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (14/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270115@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (15/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270116@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (16/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270117@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (17/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270118@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (18/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270121@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (21/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270122@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (22/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270123@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (23/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270124@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (24/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270125@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (25/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270128@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (28/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270129@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (29/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270130@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (30/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110938-20270131@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (31/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e9d71001-a2ab-4258-abe4-924a79c0cbe8/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110905@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:GÁVEA SAMBA CLUBE
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270101@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (01/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270102@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (02/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270103@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (03/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270104@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (04/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270105@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (05/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270106@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (06/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270107@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (07/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270108@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (08/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270109@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (09/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270110@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (10/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270111@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (11/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270112@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (12/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270113@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (13/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270114@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (14/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270115@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (15/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270116@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (16/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270117@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (17/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270118@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (18/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270121@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (21/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270122@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (22/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270123@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (23/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270124@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (24/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270125@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (25/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270128@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (28/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270129@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (29/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270130@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (30/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270131@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (31/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/38aa7bfe-4bdb-455e-a899-cdfdf659a7ad/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-104464@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:WELCOME RIO 2027 | MUSEU ARTE MODERNA | ANO NOVO
+LOCATION:Museu de Arte Moderna do Rio de Janeiro\, Avenida Infante Dom Henr
+ ique\, 85\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110551-20270102@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:D-EDGE RIO JANEIRO 2027 (02/01)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/abc03e6d-b399-4b75-bbcd-4cda88c912a7/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110551-20270107@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:D-EDGE RIO JANEIRO 2027 (07/01)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/abc03e6d-b399-4b75-bbcd-4cda88c912a7/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110551-20270108@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:D-EDGE RIO JANEIRO 2027 (08/01)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/abc03e6d-b399-4b75-bbcd-4cda88c912a7/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110551-20270109@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:D-EDGE RIO JANEIRO 2027 (09/01)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/abc03e6d-b399-4b75-bbcd-4cda88c912a7/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110551-20270115@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:D-EDGE RIO JANEIRO 2027 (15/01)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/abc03e6d-b399-4b75-bbcd-4cda88c912a7/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110551-20270116@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:D-EDGE RIO JANEIRO 2027 (16/01)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/abc03e6d-b399-4b75-bbcd-4cda88c912a7/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110551-20270122@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:D-EDGE RIO JANEIRO 2027 (22/01)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/abc03e6d-b399-4b75-bbcd-4cda88c912a7/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110551-20270129@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:D-EDGE RIO JANEIRO 2027 (29/01)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/abc03e6d-b399-4b75-bbcd-4cda88c912a7/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110551-20270130@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:D-EDGE RIO JANEIRO 2027 (30/01)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/abc03e6d-b399-4b75-bbcd-4cda88c912a7/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2035@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Kasablanca no Templo Rio - Ingressos com desconto
-LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Kasablanca\, From House To Disco\nIngressos: https://bit.ly/templo0201\nDetalhes: https://wegoout.com.br/eventos/kasablanca-templo-rio
+LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Ri
+ o de Janeiro\, RJ
+DESCRIPTION:Line-up: Kasablanca\, From House To Disco\nIngressos: https://b
+ it.ly/templo0201\nDetalhes: https://wegoout.com.br/eventos/kasablanca-temp
+ lo-rio\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110697@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Laroc Guarujá apresenta: Mochakk
+LOCATION:Laroc Club Guarujá\, Rodovia Ariovaldo de Almeida de Viana\, S/n\
+ , Guarujá\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/234a2b2b-cb19-4098-bcf4-8ca30ec1120f/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2002@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Rio Folia - Ingressos com desconto
 LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Centro\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout.com.br/eventos/rio-folia
+DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
+ .com.br/eventos/rio-folia\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-797@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:wegoout-797-20270103@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:Arena Guarujá - Ingressos com desconto (Temporada até 22/01)
-LOCATION:Laroc Guarujá\, Rod. Ariovaldo de Almeida de Viana\, s/n\, Balneario Praia do Perequê\, Guarujá\, SP
-DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout.com.br/eventos/arena-guaruja
+SUMMARY:Arena Guarujá - Ingressos com desconto (03/01)
+LOCATION:Laroc Guarujá\, Rod. Ariovaldo de Almeida de Viana\, s/n\, Balnea
+ rio Praia do Perequê\, Guarujá\, SP
+DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
+ .com.br/eventos/arena-guaruja\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-797-20270110@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Arena Guarujá - Ingressos com desconto (10/01)
+LOCATION:Laroc Guarujá\, Rod. Ariovaldo de Almeida de Viana\, s/n\, Balnea
+ rio Praia do Perequê\, Guarujá\, SP
+DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
+ .com.br/eventos/arena-guaruja\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-797-20270117@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Arena Guarujá - Ingressos com desconto (17/01)
+LOCATION:Laroc Guarujá\, Rod. Ariovaldo de Almeida de Viana\, s/n\, Balnea
+ rio Praia do Perequê\, Guarujá\, SP
+DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
+ .com.br/eventos/arena-guaruja\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-797-20270122@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Arena Guarujá - Ingressos com desconto (22/01)
+LOCATION:Laroc Guarujá\, Rod. Ariovaldo de Almeida de Viana\, s/n\, Balnea
+ rio Praia do Perequê\, Guarujá\, SP
+DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
+ .com.br/eventos/arena-guaruja\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1975@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:S.O.S com Mochakk no Museu do Amanhã RJ - Ingressos com desconto
 LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Centro\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Mochakk\, ANNA\, Analu\, JORD\, Fancy Inc\nIngressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout.com.br/eventos/sos-sound-of-sunset
+DESCRIPTION:Line-up: Mochakk\, ANNA\, Analu\, JORD\, Fancy Inc\nIngressos: 
+ https://bit.ly/q2festasRJ\nDetalhes: https://wegoout.com.br/eventos/sos-so
+ und-of-sunset\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110845@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:ENCONTRIN DAS QUINTAS
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/c2e98406-e753-482f-a82e-4251ca48444c/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110737@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Ame Club apresenta: Bob Moses & Kasablanca
+LOCATION:AME Club\, Rodovia Dom Pedro I\, KM 118\, Valinhos\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/6fced77d-fe52-45b5-bb92-1de379cf36bc/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110866@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:GÁVEA SAMBA CLUBE
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2036@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Bob Moses no Templo Rio - Ingressos com desconto
-LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Bob Moses\, Fahlberg\, Carol Fávero\nIngressos: https://bit.ly/templo0901\nDetalhes: https://wegoout.com.br/eventos/bob-moses-templo-rio
+LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Ri
+ o de Janeiro\, RJ
+DESCRIPTION:Line-up: Bob Moses\, Fahlberg\, Carol Fávero\nIngressos: https
+ ://bit.ly/templo0901\nDetalhes: https://wegoout.com.br/eventos/bob-moses-t
+ emplo-rio\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110715@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Rio  Guetho Square
+LOCATION:Ilha Itanhangá\, Estrada da Barra da Tijuca\, 793\, Rio de Janeir
+ o\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110891@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:ENCONTRIN DAS QUINTAS
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/c2e98406-e753-482f-a82e-4251ca48444c/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110867@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:GÁVEA SAMBA CLUBE
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1944@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:System of a Down e Faith No More no Brasil 2027 - Ingressos
-LOCATION:Maracanã\, R. Prof. Eurico Rabelo\, Maracanã\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://buyticketbrasil.com/event/systemofadownefaithnomore2026?aff=wegoout\nDetalhes: https://wegoout.com.br/eventos/system-of-a-down-faith-no-more-brasil
+LOCATION:Maracanã\, R. Prof. Eurico Rabelo\, Maracanã\, Rio de Janeiro\, 
+ RJ
+DESCRIPTION:Ingressos: https://buyticketbrasil.com/event/systemofadownefait
+ hnomore2026?aff=wegoout\nDetalhes: https://wegoout.com.br/eventos/system-o
+ f-a-down-faith-no-more-brasil\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2053@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Âme Live no Templo Rio - Ingressos com desconto
-LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Âme\, Joyce Muniz\nIngressos: https://bit.ly/templo1601\nDetalhes: https://wegoout.com.br/eventos/ame-live-templo-rio
+LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Ri
+ o de Janeiro\, RJ
+DESCRIPTION:Line-up: Âme\, Joyce Muniz\nIngressos: https://bit.ly/templo16
+ 01\nDetalhes: https://wegoout.com.br/eventos/ame-live-templo-rio\nFonte: W
+ eGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1369@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Sundayz São Paulo com Dubdogz - Ingressos com desconto
-LOCATION:Varanda Estaiada\, Avenida Magalhães de Castro\, 6118\, Jardim Panorama\, São Paulo\, SP
-DESCRIPTION:Line-up: Dubdogz\nIngressos: https://bit.ly/sundayz27\nDetalhes: https://wegoout.com.br/eventos/sundayz
+LOCATION:Varanda Estaiada\, Avenida Magalhães de Castro\, 6118\, Jardim Pa
+ norama\, São Paulo\, SP
+DESCRIPTION:Line-up: Dubdogz\nIngressos: https://bit.ly/sundayz27\nDetalhes
+ : https://wegoout.com.br/eventos/sundayz\nIngressos (Ingresse): {'name': '
+ external_link'\, 'value': 'https://cart.ingresse.com/87bc3b6c-7194-4de1-92
+ 68-a53e4e831080/tickets'}\nFonte: WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-111003@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:BLOCKPARTY
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110923@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:ENCONTRIN DAS QUINTAS
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/c2e98406-e753-482f-a82e-4251ca48444c/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110894@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:GÁVEA SAMBA CLUBE
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-108424@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:BLOQUINHO DA JOY - RIO DE JANEIRO
+LOCATION:The Home\, Rua Sacadura Cabral\, 135\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2037@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Hernan Cattaneo no Templo Rio - Ingressos com desconto
-LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Hernan Cattaneo\nIngressos: https://bit.ly/templo2301\nDetalhes: https://wegoout.com.br/eventos/hernan-cattaneo-templo-rio
+LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Ri
+ o de Janeiro\, RJ
+DESCRIPTION:Line-up: Hernan Cattaneo\nIngressos: https://bit.ly/templo2301\
+ nDetalhes: https://wegoout.com.br/eventos/hernan-cattaneo-templo-rio\nFont
+ e: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110958@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Laroc Guarujá apresenta: Rewind 2027
+LOCATION:Laroc Club Guarujá\, Rodovia Ariovaldo de Almeida de Viana\, S/n\
+ , Guarujá\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/56d0318f-46bb-4901-96d4-57092fca2f0a/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-96736@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:DJ SPINNA :: 28/01/2027
+LOCATION:Heavy House\, Rua Benjamim Egas\, 297\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/c253820c-4770-415a-a5b9-995de24fe850/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110893@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:ENCONTRIN DAS QUINTAS
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/c2e98406-e753-482f-a82e-4251ca48444c/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110910@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:GÁVEA SAMBA CLUBE
+LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
+ Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110636-20270204@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:D-EDGE RIO apresenta D.CARNIVAL (04/02)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/8eba202c-6896-41ef-a758-040e8e95582a/waiting-list'}\
+ nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110636-20270205@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:D-EDGE RIO apresenta D.CARNIVAL (05/02)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/8eba202c-6896-41ef-a758-040e8e95582a/waiting-list'}\
+ nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110636-20270206@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:D-EDGE RIO apresenta D.CARNIVAL (06/02)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/8eba202c-6896-41ef-a758-040e8e95582a/waiting-list'}\
+ nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110636-20270208@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:D-EDGE RIO apresenta D.CARNIVAL (08/02)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/8eba202c-6896-41ef-a758-040e8e95582a/waiting-list'}\
+ nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110636-20270211@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:D-EDGE RIO apresenta D.CARNIVAL (11/02)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/8eba202c-6896-41ef-a758-040e8e95582a/waiting-list'}\
+ nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110636-20270212@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:D-EDGE RIO apresenta D.CARNIVAL (12/02)
+LOCATION:D-EDGE RIO\, Avenida Rodrigues Alves\, 293\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/8eba202c-6896-41ef-a758-040e8e95582a/waiting-list'}\
+ nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1214@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Funkbox Carnaval RJ - Ingressos com desconto
 LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/funkbox-rio-de-janeiro
+DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/funkbox-rio-de-janeir
+ o\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-319@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270206
 SUMMARY:BOMA no Carnaval do RJ - Ingressos com desconto
 LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Centro\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/bomacrj1202\nDetalhes: https://wegoout.com.br/eventos/boma-carnaval-rj
+DESCRIPTION:Ingressos: https://bit.ly/bomacrj1202\nDetalhes: https://wegoou
+ t.com.br/eventos/boma-carnaval-rj\nIngressos (Ingresse): {'name': 'externa
+ l_link'\, 'value': 'https://cart.ingresse.com/5f809935-4a86-4e64-a457-b9f5
+ feefd705/tickets'}\nFonte: WeGoOut + Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-1945@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:wegoout-1945-20270205@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Camarote Bar Brahma 2027 - Carnaval SP (05/02)
+LOCATION:Distrito Anhembi\, Av. Olavo Fontoura\, 1209\, Santana\, São Paul
+ o\, SP
+DESCRIPTION:Ingressos: https://cart.totalacesso.com/camarotebarbrahma2027\n
+ Detalhes: https://wegoout.com.br/eventos/camarote-bar-brahma\nFonte: WeGoO
+ ut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-1945-20270206@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Camarote Bar Brahma 2027 - Carnaval SP (06/02)
+LOCATION:Distrito Anhembi\, Av. Olavo Fontoura\, 1209\, Santana\, São Paul
+ o\, SP
+DESCRIPTION:Ingressos: https://cart.totalacesso.com/camarotebarbrahma2027\n
+ Detalhes: https://wegoout.com.br/eventos/camarote-bar-brahma\nFonte: WeGoO
+ ut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-1945-20270207@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Camarote Bar Brahma 2027 - Carnaval SP (07/02)
+LOCATION:Distrito Anhembi\, Av. Olavo Fontoura\, 1209\, Santana\, São Paul
+ o\, SP
+DESCRIPTION:Ingressos: https://cart.totalacesso.com/camarotebarbrahma2027\n
+ Detalhes: https://wegoout.com.br/eventos/camarote-bar-brahma\nFonte: WeGoO
+ ut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-1945-20270213@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:Camarote Bar Brahma 2027 - Carnaval SP
-LOCATION:Distrito Anhembi\, Av. Olavo Fontoura\, 1209\, Santana\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://cart.totalacesso.com/camarotebarbrahma2027\nDetalhes: https://wegoout.com.br/eventos/camarote-bar-brahma
+SUMMARY:Camarote Bar Brahma 2027 - Carnaval SP (13/02)
+LOCATION:Distrito Anhembi\, Av. Olavo Fontoura\, 1209\, Santana\, São Paul
+ o\, SP
+DESCRIPTION:Ingressos: https://cart.totalacesso.com/camarotebarbrahma2027\n
+ Detalhes: https://wegoout.com.br/eventos/camarote-bar-brahma\nFonte: WeGoO
+ ut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-138@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:We Make Better Days Carnaval RJ - Ingressos com desconto
 LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/carnaval-we-make-better-days-rj
+DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/carnaval-we-make-bett
+ er-days-rj\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-1483@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:wegoout-68-20270206@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270210
-SUMMARY:Odisséia Carnaval em SP - Ingressos com desconto
-LOCATION:Varanda Estaiada\, Avenida Magalhães de Castro\, 6118\, Jardim Panorama\, São Paulo\, SP
-DESCRIPTION:Line-up: Max Styler\, Beltran\, Anyma\, Mau P\, Volkoder\nIngressos: https://bit.ly/odisseiasp27\nDetalhes: https://wegoout.com.br/eventos/odisseia-de-carnaval-sp
+DTEND;VALUE=DATE:20270207
+SUMMARY:Ame Laroc Festival 2027 (06/02)
+LOCATION:Laroc Club\, Rod. Dom Pedro I\, km 118\, Bairro dos Lopes\, Valinh
+ os\, SP
+DESCRIPTION:Line-up: Armin Van Buuren\, Alesso\, Bob Sinclar\, Gordo\, Gryf
+ fin\, Kungs\, Innellea\, KREAM\, Massano\, Max Styler\, Analu\, Binaryh\, 
+ Camila Jun\, Carol Fávero\, Departamento\, ETTA\, Illusionize\, Öwnboss\
+ , Schillist\, Silvio Soul\, Viot\, Volkoder\nIngressos: https://www.ingres
+ se.com/ame-laroc-festival-2027\nDetalhes: https://wegoout.com.br/eventos/a
+ me-laroc-festival\nFonte: WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-68-20270208@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ame Laroc Festival 2027 (08/02)
+LOCATION:Laroc Club\, Rod. Dom Pedro I\, km 118\, Bairro dos Lopes\, Valinh
+ os\, SP
+DESCRIPTION:Line-up: Armin Van Buuren\, Alesso\, Bob Sinclar\, Gordo\, Gryf
+ fin\, Kungs\, Innellea\, KREAM\, Massano\, Max Styler\, Analu\, Binaryh\, 
+ Camila Jun\, Carol Fávero\, Departamento\, ETTA\, Illusionize\, Öwnboss\
+ , Schillist\, Silvio Soul\, Viot\, Volkoder\nIngressos: https://www.ingres
+ se.com/ame-laroc-festival-2027\nDetalhes: https://wegoout.com.br/eventos/a
+ me-laroc-festival\nFonte: WeGoOut + Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110436@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:BOMA PRESENTS: PEGGY GOU & CHRIS STASSY
+LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/a8a975e3-d652-4f65-80e4-53ea11048ebb/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1378@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Bloco das Gaúchas Carnaval RJ - Ingressos com desconto
 LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/bgcarnarj27\nDetalhes: https://wegoout.com.br/eventos/bloco-das-gauchas-rj
+DESCRIPTION:Ingressos: https://bit.ly/bgcarnarj27\nDetalhes: https://wegoou
+ t.com.br/eventos/bloco-das-gauchas-rj\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-68@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:ingresse-110616@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270209
-SUMMARY:Ame Laroc Festival 2027
-LOCATION:Laroc Club\, Rod. Dom Pedro I\, km 118\, Bairro dos Lopes\, Valinhos\, SP
-DESCRIPTION:Line-up: Armin Van Buuren\, Alesso\, Bob Sinclar\, Gordo\, Gryffin\, Kungs\, Innellea\, KREAM\, Massano\, Max Styler\, Analu\, Binaryh\, Camila Jun\, Carol Fávero\, Departamento\, ETTA\, Illusionize\, Öwnboss\, Schillist\, Silvio Soul\, Viot\, Volkoder\nIngressos: https://www.ingresse.com/ame-laroc-festival-2027\nDetalhes: https://wegoout.com.br/eventos/ame-laroc-festival
+DTEND;VALUE=DATE:20270207
+SUMMARY:CARNALAGOA 2027
+LOCATION:Ilha Itanhangá\, Estrada da Barra da Tijuca\, 793\, Rio de Janeir
+ o\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': None}
+ \nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110987@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Carnaval Gop Tun 2027 - São Paulo
+LOCATION:Sonora Garden\, Rua Comendador Nestor Pereira\, 33\, São Paulo\, 
+ SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/434e05ab-7e80-428c-b555-bc3c42939e43/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110877@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Carnaval Selvagem 2027
+LOCATION:Rio de Janeiro\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/0de84ce6-3d33-4928-b6fa-94c5e5a6ca45/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2043@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Esbórnia Carnaval RJ - Ingressos com desconto
 LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/esbornia-carnavalrj27\nDetalhes: https://wegoout.com.br/eventos/esbornia-carnaval-rj
+DESCRIPTION:Ingressos: https://bit.ly/esbornia-carnavalrj27\nDetalhes: http
+ s://wegoout.com.br/eventos/esbornia-carnaval-rj\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-221@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Isso Não é Uma Festa RJ Carnaval - Ingressos com desconto
 LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/nef27\nDetalhes: https://wegoout.com.br/eventos/isso-nao-e-uma-festa-rj
+DESCRIPTION:Ingressos: https://bit.ly/nef27\nDetalhes: https://wegoout.com.
+ br/eventos/isso-nao-e-uma-festa-rj\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-215@radar-eletronica
-DTSTAMP:20261212T015010Z
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270214
-SUMMARY:Carnaval na Cidade SP - CarnaUOL
-LOCATION:Centro Esportivo Tietê\, Av. Santos Dumont\, 843\, Luz\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://bit.ly/cnc27\nDetalhes: https://wegoout.com.br/eventos/carnaval-na-cidade
+UID:ingresse-110728-20270206@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Odisséia Carnaval :: 2027 (06/02)
+LOCATION:Av. Dr. Chucri Zaidan\, 155\, Avenida Doutor Chucri Zaidan\, 155\,
+  São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/f417f095-5b99-4e5b-975c-7211bc6368a1/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110728-20270208@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Odisséia Carnaval :: 2027 (08/02)
+LOCATION:Av. Dr. Chucri Zaidan\, 155\, Avenida Doutor Chucri Zaidan\, 155\,
+  São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/f417f095-5b99-4e5b-975c-7211bc6368a1/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110728-20270209@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Odisséia Carnaval :: 2027 (09/02)
+LOCATION:Av. Dr. Chucri Zaidan\, 155\, Avenida Doutor Chucri Zaidan\, 155\,
+  São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/f417f095-5b99-4e5b-975c-7211bc6368a1/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-1483-20270206@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Odisséia Carnaval em SP - Ingressos com desconto (06/02)
+LOCATION:Varanda Estaiada\, Avenida Magalhães de Castro\, 6118\, Jardim Pa
+ norama\, São Paulo\, SP
+DESCRIPTION:Line-up: Max Styler\, Beltran\, Anyma\, Mau P\, Volkoder\nIngre
+ ssos: https://bit.ly/odisseiasp27\nDetalhes: https://wegoout.com.br/evento
+ s/odisseia-de-carnaval-sp\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-1483-20270208@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Odisséia Carnaval em SP - Ingressos com desconto (08/02)
+LOCATION:Varanda Estaiada\, Avenida Magalhães de Castro\, 6118\, Jardim Pa
+ norama\, São Paulo\, SP
+DESCRIPTION:Line-up: Max Styler\, Beltran\, Anyma\, Mau P\, Volkoder\nIngre
+ ssos: https://bit.ly/odisseiasp27\nDetalhes: https://wegoout.com.br/evento
+ s/odisseia-de-carnaval-sp\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-1483-20270209@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Odisséia Carnaval em SP - Ingressos com desconto (09/02)
+LOCATION:Varanda Estaiada\, Avenida Magalhães de Castro\, 6118\, Jardim Pa
+ norama\, São Paulo\, SP
+DESCRIPTION:Line-up: Max Styler\, Beltran\, Anyma\, Mau P\, Volkoder\nIngre
+ ssos: https://bit.ly/odisseiasp27\nDetalhes: https://wegoout.com.br/evento
+ s/odisseia-de-carnaval-sp\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2038@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Armin Van Buuren no Templo Rio - Ingressos com desconto
-LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Armin Van Buuren\, Cat Dealers\nIngressos: https://bit.ly/templo0702\nDetalhes: https://wegoout.com.br/eventos/armin-van-buuren-templo-rio
+LOCATION:Templo Rio\, Estrada Das Furnas próximo ao 2711\, Itanhangá\, Ri
+ o de Janeiro\, RJ
+DESCRIPTION:Line-up: Armin Van Buuren\, Cat Dealers\nIngressos: https://bit
+ .ly/templo0702\nDetalhes: https://wegoout.com.br/eventos/armin-van-buuren-
+ templo-rio\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110437@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:BOMA PRESENTS: ADRIATIQUE & BEN STERLING
+LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/1d04454a-fc01-4945-a37a-06ff5176e7b4/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-134-20270207@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Camarote N1 Sapucaí - Ingressos com desconto (07/02)
+LOCATION:Sambódromo da Marquês de Sapucaí\, R. Marquês de Sapucaí\, Sa
+ nto Cristo\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos: https://bit.ly/camaroten127\nDetalhes: https://wegoo
+ ut.com.br/eventos/camarote-n1-sapucai\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-134-20270208@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Camarote N1 Sapucaí - Ingressos com desconto (08/02)
+LOCATION:Sambódromo da Marquês de Sapucaí\, R. Marquês de Sapucaí\, Sa
+ nto Cristo\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos: https://bit.ly/camaroten127\nDetalhes: https://wegoo
+ ut.com.br/eventos/camarote-n1-sapucai\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-134-20270209@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Camarote N1 Sapucaí - Ingressos com desconto (09/02)
+LOCATION:Sambódromo da Marquês de Sapucaí\, R. Marquês de Sapucaí\, Sa
+ nto Cristo\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos: https://bit.ly/camaroten127\nDetalhes: https://wegoo
+ ut.com.br/eventos/camarote-n1-sapucai\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-134-20270213@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Camarote N1 Sapucaí - Ingressos com desconto (13/02)
+LOCATION:Sambódromo da Marquês de Sapucaí\, R. Marquês de Sapucaí\, Sa
+ nto Cristo\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos: https://bit.ly/camaroten127\nDetalhes: https://wegoo
+ ut.com.br/eventos/camarote-n1-sapucai\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-257@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Carnaval 415 com Vintage Culture
 LOCATION:Club415\, Rua Star\, 415\, Jardim Canada\, Nova Lima\, MG
-DESCRIPTION:Line-up: Vintage Culture\, Max Styler\, Illusionize\, Doozie\nIngressos: https://www.sympla.com.br/carnaval-415---vintage-culture__3651057?afid=114981\nDetalhes: https://wegoout.com.br/eventos/carnaval-eletronico-club415
+DESCRIPTION:Line-up: Vintage Culture\, Max Styler\, Illusionize\, Doozie\nI
+ ngressos: https://www.sympla.com.br/carnaval-415---vintage-culture__365105
+ 7?afid=114981\nDetalhes: https://wegoout.com.br/eventos/carnaval-eletronic
+ o-club415\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-134@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:wegoout-215-20270207@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270214
-SUMMARY:Camarote N1 Sapucaí - Ingressos com desconto
-LOCATION:Sambódromo da Marquês de Sapucaí\, R. Marquês de Sapucaí\, Santo Cristo\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/camaroten127\nDetalhes: https://wegoout.com.br/eventos/camarote-n1-sapucai
+DTEND;VALUE=DATE:20270208
+SUMMARY:Carnaval na Cidade SP - CarnaUOL (07/02)
+LOCATION:Centro Esportivo Tietê\, Av. Santos Dumont\, 843\, Luz\, São Pau
+ lo\, SP
+DESCRIPTION:Ingressos: https://bit.ly/cnc27\nDetalhes: https://wegoout.com.
+ br/eventos/carnaval-na-cidade\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-2055@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:wegoout-215-20270208@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-SUMMARY:SubaJovem Carnaval RJ - Ingressos com desconto
-LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/SUBA-RJ\nDetalhes: https://wegoout.com.br/eventos/subajovem-rj
+SUMMARY:Carnaval na Cidade SP - CarnaUOL (08/02)
+LOCATION:Centro Esportivo Tietê\, Av. Santos Dumont\, 843\, Luz\, São Pau
+ lo\, SP
+DESCRIPTION:Ingressos: https://bit.ly/cnc27\nDetalhes: https://wegoout.com.
+ br/eventos/carnaval-na-cidade\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-215-20270213@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Carnaval na Cidade SP - CarnaUOL (13/02)
+LOCATION:Centro Esportivo Tietê\, Av. Santos Dumont\, 843\, Luz\, São Pau
+ lo\, SP
+DESCRIPTION:Ingressos: https://bit.ly/cnc27\nDetalhes: https://wegoout.com.
+ br/eventos/carnaval-na-cidade\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110360@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:BAILE DA SYON CARNAVAL | FULL OPEN BAR
+LOCATION:Rio de Janeiro\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/150f851e-9c32-4a42-933c-b0550403d859/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110438@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:BOMA PRESENTS: MICHAEL BIBI\, DENNIS CRUZ & MAU P
+LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/f3462fae-31b4-4bf0-a52a-d4b5cd945072/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1219@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Baile da Syon Carnaval RJ - Ingressos com desconto
 LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Syon Trio\nIngressos: https://bit.ly/syon-carnarj\nDetalhes: https://wegoout.com.br/eventos/baile-da-syon
+DESCRIPTION:Line-up: Syon Trio\nIngressos: https://bit.ly/syon-carnarj\nDet
+ alhes: https://wegoout.com.br/eventos/baile-da-syon\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-111052@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:DANADO 2027 | CARNAVAL HIGH CLUB SP
+LOCATION:High Club São Paulo\, Rua João Rudge\, 115\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/f815c09d-acf2-4475-9644-85a58967c050/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-909@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Majestique Carnaval RJ - Ingressos com desconto
 LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/majestique27\nDetalhes: https://wegoout.com.br/eventos/majestique-carnaval
+DESCRIPTION:Ingressos: https://bit.ly/majestique27\nDetalhes: https://wegoo
+ ut.com.br/eventos/majestique-carnaval\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-2055@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:SubaJovem Carnaval RJ - Ingressos com desconto
+LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos: https://bit.ly/SUBA-RJ\nDetalhes: https://wegoout.co
+ m.br/eventos/subajovem-rj\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110439@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:BOMA PRESENTS: FISHER & MOCHAKK
+LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/630b17b0-7e2b-47db-bf8c-18e10e323073/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-416@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:CarnaRARA 2027 - Ingressos com desconto
 LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: Seth Troxler\nIngressos: https://bit.ly/carnarara2027\nDetalhes: https://wegoout.com.br/eventos/carnarara
+DESCRIPTION:Line-up: Seth Troxler\nIngressos: https://bit.ly/carnarara2027\
+ nDetalhes: https://wegoout.com.br/eventos/carnarara\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110440@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:BOMA PRESENTS: VINTAGE CULTURE & FRANKY RIZARDO
+LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/cd91f400-3326-4d42-aaf3-a50b630d162d/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2058@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270213
 SUMMARY:Festa Água Viva Carnaval 2027 RJ - Ingressos com desconto
 LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Line-up: DJ Tennis\nIngressos: https://www.sympla.com.br/evento/agua-viva-carnival-2027/3652631\nDetalhes: https://wegoout.com.br/eventos/festa-agua-viva
+DESCRIPTION:Line-up: DJ Tennis\nIngressos: https://www.sympla.com.br/evento
+ /agua-viva-carnival-2027/3652631\nDetalhes: https://wegoout.com.br/eventos
+ /festa-agua-viva\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1517@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mandacaru com Nattan no RJ - Ingressos com desconto
 LOCATION:Local a divulgar\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/mandacaru-carnarj\nDetalhes: https://wegoout.com.br/eventos/mandacaru-nattan-rio-de-janeiro
+DESCRIPTION:Ingressos: https://bit.ly/mandacaru-carnarj\nDetalhes: https://
+ wegoout.com.br/eventos/mandacaru-nattan-rio-de-janeiro\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110441@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:BOMA PRESENTS: DAWN PATROL | MAZ & ANTDOT
+LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Rio de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e84b5b4d-aa59-4aeb-b049-76bbef82f10f/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-111034@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:BAILE DA JAPONESA 2027 | HIGH CLUB SÃO PAULO
+LOCATION:High Club São Paulo\, Rua João Rudge\, 115\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/b0af5533-6622-4906-b082-c3d9d0d1dc94/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1958@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Ivete Sangalo no Ibirapuera: A La Sangalo - Ingressos com desconto
-LOCATION:Parque Ibirapuera\, Av. Pedro Álvares Cabral\, Vila Mariana\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://bit.ly/a-la-sangalo\nDetalhes: https://wegoout.com.br/eventos/a-la-sangalo
+LOCATION:Parque Ibirapuera\, Av. Pedro Álvares Cabral\, Vila Mariana\, Sã
+ o Paulo\, SP
+DESCRIPTION:Ingressos: https://bit.ly/a-la-sangalo\nDetalhes: https://wegoo
+ ut.com.br/eventos/a-la-sangalo\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110707@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Keinemusik Brasil 2027
+LOCATION:Axia Marina da Glória\, Avenida Infante Dom Henrique\, S/N\, Rio 
+ de Janeiro\, RJ
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/cebb506c-420a-4635-aea2-1055b88e10ae/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-41@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
 SUMMARY:Lollapalooza Brasil 2027: line-up\, ingressos e preços
-LOCATION:Autódromo de Interlagos\, Av. Sen. Teotônio Vilela\, Jardim Maia\, São Paulo\, SP
-DESCRIPTION:Line-up: Rüfüs Du Sol\, James Hype\, BLANCAh\, L_cio\, ZEDD\, Kasablanca\, Zerb\, Barja\, ETTA\, Bruno Martini\, FatSync\, Charlotte De Witte\, Blond:ish\, Ashibah\, RUBACK\, Due\nIngressos: https://www.ticketmaster.com.br/event/lollapaloozabr\nDetalhes: https://wegoout.com.br/eventos/lollapalooza-brasil
+LOCATION:Autódromo de Interlagos\, Av. Sen. Teotônio Vilela\, Jardim Maia
+ \, São Paulo\, SP
+DESCRIPTION:Line-up: Rüfüs Du Sol\, James Hype\, BLANCAh\, L_cio\, ZEDD\,
+  Kasablanca\, Zerb\, Barja\, ETTA\, Bruno Martini\, FatSync\, Charlotte De
+  Witte\, Blond:ish\, Ashibah\, RUBACK\, Due\nIngressos: https://www.ticket
+ master.com.br/event/lollapaloozabr\nDetalhes: https://wegoout.com.br/event
+ os/lollapalooza-brasil\nFonte: WeGoOut
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-109874-20270409@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Gop Tun Festival 2027 (09/04)
+LOCATION:Praça Charles Miller\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e0312f35-77ef-41ba-b3b2-d5ff1339cb09/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-109874-20270410@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Gop Tun Festival 2027 (10/04)
+LOCATION:Praça Charles Miller\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/e0312f35-77ef-41ba-b3b2-d5ff1339cb09/tickets'}\nFont
+ e: Ingresse
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-225@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:Gop Tun Festival 2027 - Ingressos com desconto
-LOCATION:Estádio do Pacaembú - Mercado Livre Arena\, Praça Charles Miller\, Pacaembu\, São Paulo\, SP
-DESCRIPTION:Line-up: Gop Tun DJs\, Nina Kraviz\nIngressos: https://wegoout.com.br/eventos/gop-tun-festival
+LOCATION:Estádio do Pacaembú - Mercado Livre Arena\, Praça Charles Mille
+ r\, Pacaembu\, São Paulo\, SP
+DESCRIPTION:Line-up: Gop Tun DJs\, Nina Kraviz\nIngressos: https://wegoout.
+ com.br/eventos/gop-tun-festival\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1600@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270426
 SUMMARY:Bangers Open Air 2027
-LOCATION:Memorial da América Latina\, Av. Mário de Andrade\, 664\, Barra Funda\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://buyticketbrasil.com/datas/bangersopenairbrasil2026?aff=wegoout\nDetalhes: https://wegoout.com.br/eventos/bangers-open-air
+LOCATION:Memorial da América Latina\, Av. Mário de Andrade\, 664\, Barra 
+ Funda\, São Paulo\, SP
+DESCRIPTION:Ingressos: https://buyticketbrasil.com/datas/bangersopenairbras
+ il2026?aff=wegoout\nDetalhes: https://wegoout.com.br/eventos/bangers-open-
+ air\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-212@radar-eletronica
-DTSTAMP:20261212T015010Z
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270503
 SUMMARY:Tomorrowland Brasil 2027
 LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Itu\, SP
-DESCRIPTION:Ingressos: https://brasil.tomorrowland.com/pt/ingressos-pacotes/ingressos-do-festival/\nDetalhes: https://wegoout.com.br/eventos/tomorrowland-brasil
+DESCRIPTION:Ingressos: https://brasil.tomorrowland.com/pt/ingressos-pacotes
+ /ingressos-do-festival/\nDetalhes: https://wegoout.com.br/eventos/tomorrow
+ land-brasil\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-269@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:wegoout-269-20270528@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270528
-DTEND;VALUE=DATE:20270530
-SUMMARY:Só Track Boa 2027 São Paulo
-LOCATION:Autódromo de Interlagos\, Av. Sen. Teotônio Vilela\, Jardim Maia\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://www.ingresse.com/so-track-boa-2027\nDetalhes: https://wegoout.com.br/eventos/so-track-boa-sp
+DTEND;VALUE=DATE:20270529
+SUMMARY:Só Track Boa 2027 São Paulo (28/05)
+LOCATION:Autódromo de Interlagos\, Av. Sen. Teotônio Vilela\, Jardim Maia
+ \, São Paulo\, SP
+DESCRIPTION:Ingressos: https://www.ingresse.com/so-track-boa-2027\nDetalhes
+ : https://wegoout.com.br/eventos/so-track-boa-sp\nFonte: WeGoOut + Ingress
+ e
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-991@radar-eletronica
-DTSTAMP:20261212T015010Z
+UID:wegoout-269-20270529@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Só Track Boa 2027 São Paulo (29/05)
+LOCATION:Autódromo de Interlagos\, Av. Sen. Teotônio Vilela\, Jardim Maia
+ \, São Paulo\, SP
+DESCRIPTION:Ingressos: https://www.ingresse.com/so-track-boa-2027\nDetalhes
+ : https://wegoout.com.br/eventos/so-track-boa-sp\nFonte: WeGoOut + Ingress
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110842@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:KOBOSIL ALL NIGHT LONG | 44 TOUR
+LOCATION:São Paulo\, São Paulo\, SP
+DESCRIPTION:Ingressos (Ingresse): {'name': 'external_link'\, 'value': 'http
+ s://cart.ingresse.com/0f53dd54-ff70-4159-9afc-201bc2e0b442/tickets'}\nFont
+ e: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-991-20270904@radar-eletronica
+DTSTAMP:20261213T023016Z
 DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:The Town 2027 (04/09)
+LOCATION:Autódromo de Interlagos\, Av. Sen. Teotônio Vilela\, Jardim Maia
+ \, São Paulo\, SP
+DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/the-town\nFonte: WeGo
+ Out
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-991-20270905@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:The Town 2027 (05/09)
+LOCATION:Autódromo de Interlagos\, Av. Sen. Teotônio Vilela\, Jardim Maia
+ \, São Paulo\, SP
+DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/the-town\nFonte: WeGo
+ Out
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-991-20270906@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:The Town 2027 (06/09)
+LOCATION:Autódromo de Interlagos\, Av. Sen. Teotônio Vilela\, Jardim Maia
+ \, São Paulo\, SP
+DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/the-town\nFonte: WeGo
+ Out
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-991-20270911@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:The Town 2027 (11/09)
+LOCATION:Autódromo de Interlagos\, Av. Sen. Teotônio Vilela\, Jardim Maia
+ \, São Paulo\, SP
+DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/the-town\nFonte: WeGo
+ Out
+END:VEVENT
+BEGIN:VEVENT
+UID:wegoout-991-20270912@radar-eletronica
+DTSTAMP:20261213T023016Z
+DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
-SUMMARY:The Town 2027
-LOCATION:Autódromo de Interlagos\, Av. Sen. Teotônio Vilela\, Jardim Maia\, São Paulo\, SP
-DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/the-town
+SUMMARY:The Town 2027 (12/09)
+LOCATION:Autódromo de Interlagos\, Av. Sen. Teotônio Vilela\, Jardim Maia
+ \, São Paulo\, SP
+DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/the-town\nFonte: WeGo
+ Out
 END:VEVENT
 END:VCALENDAR
