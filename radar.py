@@ -9,9 +9,13 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-API_URL = "https://api.wegoout.com.br/api/events?future=true&page=1&perPage=9999"
+API_URL = os.environ.get("WEGOOUT_API_URL") or "https://api.wegoout.com.br/api/events?future=true&page=1&perPage=9999"
 # Busca pública que o próprio site da Ingresse usa (sem chave). Não é documentada: pode mudar.
 INGRESSE_URL = "https://event-search.ingresse.com/1"
+HTTP_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept": "application/json",
+}
 TZ = ZoneInfo("America/Sao_Paulo")
 
 # Produtoras da Ingresse que entram sempre (se estiverem nas cidades do radar)
@@ -73,7 +77,7 @@ def escapar_ics(texto: str) -> str:
     if not texto:
         return ""
     return (
-        texto.replace("\\", "\\\\")
+        str(texto).replace("\\", "\\\\")
         .replace(";", "\\;")
         .replace(",", "\\,")
         .replace("\n", "\\n")
@@ -92,6 +96,23 @@ def dobrar_linha_ics(linha: str) -> str:
         atual += b
     saida.append(atual.decode("utf-8"))
     return "\r\n ".join(saida)
+
+
+def _extrair_url(valor) -> str:
+    """Normaliza campos de link que às vezes vêm como dict (ex.: attributes.externalLink da Ingresse)."""
+    if isinstance(valor, str):
+        return valor.strip()
+    if isinstance(valor, dict):
+        if valor.get("enabled") is False or valor.get("active") is False:
+            return ""
+        for chave in ("url", "href", "link", "value"):
+            v = valor.get(chave)
+            if isinstance(v, str) and v.strip():
+                return v.strip()
+        for v in valor.values():
+            if isinstance(v, str) and v.strip().startswith(("http://", "https://")):
+                return v.strip()
+    return ""
 
 
 def parse_data(texto):
@@ -236,8 +257,9 @@ def _novo_role(**kw):
     return role
 
 
-def _chaves_ingresse_no_link(link: str):
+def _chaves_ingresse_no_link(link) -> set:
     """Extrai do link de ingresso o que identifica um evento da Ingresse (slug ou uuid do carrinho)."""
+    link = _extrair_url(link)
     if not link or "ingresse" not in link:
         return set()
     chaves = set()
@@ -253,6 +275,20 @@ def _chaves_ingresse_no_link(link: str):
     return chaves
 
 
+def buscar_wegoout():
+    ultimo_erro = None
+    for tentativa in range(2):
+        try:
+            resp = requests.get(API_URL, headers=HTTP_HEADERS, timeout=(15, 30))
+            resp.raise_for_status()
+            return resp.json().get("data", [])
+        except requests.RequestException as err:
+            ultimo_erro = err
+            if tentativa == 0:
+                time.sleep(3)
+    raise ultimo_erro
+
+
 def roles_wegoout(eventos):
     roles = []
     for ev in eventos:
@@ -266,7 +302,8 @@ def roles_wegoout(eventos):
         partes = [local_nome, (loc.get("address") or "").strip(), (loc.get("neighborhood") or "").strip(), cidade, estado]
         slug = ev.get("slug", "")
         link_wgo = f"https://wegoout.com.br/eventos/{slug}" if slug else ""
-        link_ingresso = ev.get("tickets_link") or link_wgo
+        tickets_link = _extrair_url(ev.get("tickets_link"))
+        link_ingresso = tickets_link or link_wgo
         links = [("Ingressos", link_ingresso)] if link_ingresso else []
         if link_wgo and link_wgo != link_ingresso:
             links.append(("Detalhes", link_wgo))
@@ -282,7 +319,7 @@ def roles_wegoout(eventos):
             cupom=ev.get("coupon_code"),
             links=links,
             fonte="WeGoOut",
-            chaves_link=_chaves_ingresse_no_link(ev.get("tickets_link") or ""),
+            chaves_link=_chaves_ingresse_no_link(tickets_link),
         ))
     return roles
 
@@ -294,6 +331,7 @@ def buscar_ingresse():
         r = requests.get(
             INGRESSE_URL,
             params={"size": tamanho, "offset": offset, "from": "now-6h", "orderBy": "sessions.dateTime"},
+            headers=HTTP_HEADERS,
             timeout=30,
         )
         r.raise_for_status()
@@ -361,7 +399,7 @@ def roles_ingresse(eventos, casas_wegoout):
         else:
             occ = [(d, d + timedelta(days=1), f" ({d.strftime('%d/%m')})", f"-{d.strftime('%Y%m%d')}") for d in dias]
         slug = ev.get("slug") or ""
-        link = (ev.get("attributes") or {}).get("externalLink") or (f"https://www.ingresse.com/{slug}" if slug else "")
+        link = _extrair_url((ev.get("attributes") or {}).get("externalLink")) or (f"https://www.ingresse.com/{slug}" if slug else "")
         chaves = {slug, str(ev.get("id"))} | _chaves_ingresse_no_link(link)
         chaves.discard("")
         partes = [place.get("name"), place.get("street"), cidade, place.get("state")]
@@ -415,7 +453,7 @@ def juntar(wgo, ing):
             continue
         par["ids"] = par["ids"] + r["ids"]
         par["ocorrencias"] = r["ocorrencias"]
-        if not any("ingresse" in (l or "") for _, l in par["links"]):
+        if not any(isinstance(l, str) and "ingresse" in l for _, l in par["links"]):
             par["links"] = par["links"] + r["links"]
         par["fonte"] = "WeGoOut + Ingresse"
     return resultado
@@ -425,8 +463,38 @@ def juntar(wgo, ing):
 # Saídas: agenda.ics e Telegram
 # ---------------------------------------------------------------------------
 
-def gerar_ics(roles: list):
+def _vevents_wegoout_preservados(roles_atuais: list) -> list:
+    """Se o WeGoOut falhar, preserva na agenda.ics os VEVENTs futuros do WeGoOut já salvos."""
+    if not os.path.exists(ICS_FILE):
+        return []
+    hoje_str = datetime.now(TZ).date().strftime("%Y%m%d")
+    chaves_atuais = set()
+    for r in roles_atuais:
+        chaves_atuais.update(r.get("chaves_link") or set())
+    try:
+        with open(ICS_FILE, "r", encoding="utf-8") as f:
+            conteudo = re.sub(r"\r?\n[ \t]", "", f.read())
+    except OSError:
+        return []
+
+    preservados = []
+    for bloco in re.findall(r"BEGIN:VEVENT[\s\S]*?END:VEVENT", conteudo):
+        if "\nUID:wegoout-" not in f"\n{bloco}":
+            continue
+        m_fim = re.search(r"DTEND(?:;[^:]*)?:(\d{8})", bloco)
+        if m_fim and m_fim.group(1) <= hoje_str:
+            continue
+        if chaves_atuais:
+            urls = re.findall(r"https?://[^\s\\]+", bloco)
+            if any(_chaves_ingresse_no_link(u) & chaves_atuais for u in urls):
+                continue
+        preservados.extend(bloco.splitlines())
+    return preservados
+
+
+def gerar_ics(roles: list, preservar_wegoout: bool = False):
     os.makedirs(os.path.dirname(ICS_FILE), exist_ok=True)
+    extras = _vevents_wegoout_preservados(roles) if preservar_wegoout else []
     linhas = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
@@ -458,38 +526,43 @@ def gerar_ics(roles: list):
                 "END:VEVENT",
             ])
 
+    linhas.extend(extras)
     linhas.append("END:VCALENDAR")
     with open(ICS_FILE, "w", encoding="utf-8") as f:
         f.write("\r\n".join(dobrar_linha_ics(l) for l in linhas) + "\r\n")
 
 
 def mensagem_novo(r):
-    e = html.escape
+    e = lambda v: html.escape(str(v or ""))
     occ = r["ocorrencias"]
     datas = ", ".join(o[0].strftime("%d/%m/%Y") for o in occ)
     if len(occ) == 1 and occ[0][2]:  # temporada
         datas += occ[0][2]
-    link = r["links"][0][1] if r["links"] else ""
+    link = _extrair_url(r["links"][0][1]) if r["links"] else ""
     cupom = f"\n🎟️ Cupom: <code>{e(r['cupom'])}</code>" if r["cupom"] else ""
+    linha_link = f"🔗 {e(link)}\n" if link else ""
     return (
         f"🚨 <b>Novo rolê no radar!</b>\n\n"
         f"🎵 <b>{e(r['nome'])}</b>\n"
         f"📅 {e(datas)}\n"
         f"📍 {e(r['local_nome'] or 'Local a confirmar')} — {e(r['cidade'])}{cupom}\n"
-        f"🔗 {e(link)}\n"
+        f"{linha_link}"
         f"<i>via {e(r['fonte'])}</i>"
     )
 
 
 def main():
-    resp = requests.get(API_URL, timeout=30)
-    resp.raise_for_status()
-    todos = resp.json().get("data", [])
-    filtrados = [
-        ev for ev in todos
-        if normalizar(((ev.get("location") or {}).get("city") or {}).get("name", "")) in CIDADES_ALVO
-    ]
-    wgo = roles_wegoout(filtrados)
+    todos, wgo, wegoout_ok = [], [], False
+    try:
+        todos = buscar_wegoout()
+        filtrados = [
+            ev for ev in todos
+            if normalizar(((ev.get("location") or {}).get("city") or {}).get("name", "")) in CIDADES_ALVO
+        ]
+        wgo = roles_wegoout(filtrados)
+        wegoout_ok = True
+    except Exception as err:
+        print(f"::warning::WeGoOut indisponível, seguindo só com Ingresse: {err}")
 
     # Ingresse é complementar: se falhar, o radar segue só com o WeGoOut
     ing, ingresse_ok = [], False
@@ -498,11 +571,14 @@ def main():
         casas_wegoout.discard("")
         ing = roles_ingresse(buscar_ingresse(), casas_wegoout)
         ingresse_ok = True
-    except Exception as e:
-        print(f"Ingresse indisponível, seguindo só com WeGoOut: {e}")
+    except Exception as err:
+        print(f"::warning::Ingresse indisponível, seguindo só com WeGoOut: {err}")
+
+    if not wegoout_ok and not ingresse_ok:
+        raise RuntimeError("Nenhuma fonte disponível (WeGoOut e Ingresse falharam).")
 
     roles = juntar(wgo, ing)
-    gerar_ics(roles)
+    gerar_ics(roles, preservar_wegoout=not wegoout_ok)
 
     primeira_vez = not os.path.exists(VISTOS_FILE)
     vistos = set()
@@ -544,14 +620,20 @@ def main():
                 f"Daqui pra frente aviso os novos das duas fontes."
             )
         for r in avisar:
-            if enviar_telegram(mensagem_novo(r)):
-                vistos.update(r["ids"])  # só marca como visto o que chegou de verdade
+            try:
+                if enviar_telegram(mensagem_novo(r)):
+                    vistos.update(r["ids"])  # só marca como visto o que chegou de verdade
+            except Exception as err:
+                print(f"::warning::Erro ao avisar rolê {r.get('uid')}: {err}")
             time.sleep(1)
 
     with open(VISTOS_FILE, "w", encoding="utf-8") as f:
         json.dump(sorted(vistos, key=lambda v: (isinstance(v, str), str(v).zfill(12))), f, indent=2)
 
-    print(f"Concluído: {len(roles)} rolês ({len(wgo)} WeGoOut, {len(ing)} Ingresse antes de juntar), {len(novos)} novos.")
+    print(
+        f"Concluído: {len(roles)} rolês ({len(wgo)} WeGoOut [{'ok' if wegoout_ok else 'falhou'}], "
+        f"{len(ing)} Ingresse [{'ok' if ingresse_ok else 'falhou'}] antes de juntar), {len(novos)} novos."
+    )
 
 
 if __name__ == "__main__":
