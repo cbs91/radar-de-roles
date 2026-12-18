@@ -15,9 +15,23 @@ INGRESSE_URL = "https://event-search.ingresse.com/1"
 # API pública oficial (somente leitura, sem chave) da Zig Tickets
 ZIG_URL = "https://m.zig.tickets/api/public/v1/events"
 ZIG_ESTADOS = ("SP", "RJ", "MG")
+# Páginas SSR públicas da Shotgun Live (gêneros oficiais de /api/data/music-genres; não há slug "edm")
+SHOTGUN_BASE = "https://shotgun.live"
+SHOTGUN_CIDADES = (
+    ("sao-paulo", "São Paulo"),
+    ("rio-de-janeiro", "Rio de Janeiro"),
+    ("belo-horizonte", "Belo Horizonte"),
+    ("campinas", "Campinas"),
+)
+SHOTGUN_GENEROS = ("bass-music", "trance", "techno", "house", "hard-music")
 HTTP_HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept": "application/json",
+}
+HTML_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.8",
 }
 TZ = ZoneInfo("America/Sao_Paulo")
 
@@ -302,8 +316,17 @@ def _chaves_zig_no_link(link) -> set:
     return {f"zig:{m.group(1)}"} if m else set()
 
 
+def _chaves_shotgun_no_link(link) -> set:
+    """Extrai o slug do evento em links da Shotgun (com prefixo para não colidir com outras fontes)."""
+    link = _extrair_url(link)
+    if not link or "shotgun.live" not in link:
+        return set()
+    m = re.search(r"shotgun\.live/(?:[a-z]{2}(?:-[a-z]{2})?/)?events/([a-z0-9][a-z0-9-]+)", link)
+    return {f"sg:{m.group(1)}"} if m else set()
+
+
 def _chaves_no_link(link) -> set:
-    return _chaves_ingresse_no_link(link) | _chaves_zig_no_link(link)
+    return _chaves_ingresse_no_link(link) | _chaves_zig_no_link(link) | _chaves_shotgun_no_link(link)
 
 
 def buscar_wegoout():
@@ -580,6 +603,142 @@ def roles_zig(eventos, casas_wegoout):
     return roles
 
 
+def _extrair_jsonld_evento(pagina_html: str):
+    """Retorna o primeiro bloco JSON-LD MusicEvent/Event encontrado no HTML da Shotgun."""
+    for bloco in re.findall(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>([\s\S]*?)</script>', pagina_html, re.I):
+        try:
+            dado = json.loads(bloco.strip())
+        except json.JSONDecodeError:
+            continue
+        candidatos = dado if isinstance(dado, list) else (dado.get("@graph") if isinstance(dado, dict) and isinstance(dado.get("@graph"), list) else [dado])
+        for item in candidatos:
+            if isinstance(item, dict) and item.get("@type") in {"MusicEvent", "Event"}:
+                return item
+    return None
+
+
+def _get_shotgun_html(sessao, url: str, params=None) -> str:
+    r = sessao.get(url, params=params, headers=HTML_HEADERS, timeout=(15, 30))
+    if r.status_code in {403, 429}:
+        raise PermissionError(f"Shotgun bloqueou requisição ({r.status_code}) em {url}")
+    if r.status_code == 404:
+        return ""
+    r.raise_for_status()
+    return r.text
+
+
+def buscar_shotgun():
+    """Coleta eventos futuros das páginas SSR da Shotgun por cidade/gênero e lê o JSON-LD de cada slug único."""
+    sessao = requests.Session()
+    slugs_por_cidade = {}  # slug -> nome legível da cidade
+    for cidade_slug, cidade_nome in SHOTGUN_CIDADES:
+        for genero in SHOTGUN_GENEROS:
+            url = f"{SHOTGUN_BASE}/pt-br/cities/{cidade_slug}/{genero}"
+            vistos_pagina = set()
+            for pagina in range(6):  # paginação cumulativa ?page=N (~80 eventos máx. por cidade/gênero)
+                params = {"page": pagina} if pagina > 0 else None
+                pagina_html = _get_shotgun_html(sessao, url, params=params)
+                if not pagina_html:
+                    break
+                achados = set(re.findall(r'href="(?:/(?:pt-br|en))?/events/([a-z0-9][a-z0-9-]+)"', pagina_html))
+                novos = achados - vistos_pagina
+                for slug in novos:
+                    slugs_por_cidade.setdefault(slug, cidade_nome)
+                vistos_pagina |= achados
+                if not novos or "Ver mais" not in pagina_html:
+                    break
+                time.sleep(0.35)
+            time.sleep(0.25)
+
+    if not slugs_por_cidade:
+        raise RuntimeError("Shotgun retornou 0 eventos nas listagens (possível bloqueio ou mudança no HTML).")
+
+    eventos = []
+    bloqueios_seguidos = 0
+    for slug, cidade_nome in slugs_por_cidade.items():
+        url = f"{SHOTGUN_BASE}/pt-br/events/{slug}"
+        try:
+            pagina_html = _get_shotgun_html(sessao, url)
+            bloqueios_seguidos = 0
+        except PermissionError:
+            bloqueios_seguidos += 1
+            if bloqueios_seguidos >= 3:
+                raise
+            time.sleep(2)
+            continue
+        except requests.RequestException as err:
+            print(f"Shotgun: falha ao ler {slug}: {err}")
+            continue
+        if not pagina_html:
+            continue
+        ev = _extrair_jsonld_evento(pagina_html)
+        if ev:
+            ev["_slug"] = slug
+            ev["_cidade_nome"] = cidade_nome
+            eventos.append(ev)
+        time.sleep(0.35)
+    if not eventos:
+        raise RuntimeError("Shotgun: nenhum evento com JSON-LD encontrado nas páginas de detalhe.")
+    return eventos
+
+
+def roles_shotgun(eventos):
+    hoje = datetime.now(TZ).date()
+    roles = []
+    for ev in eventos:
+        status = str(ev.get("eventStatus") or "")
+        if "Cancelled" in status or "Canceled" in status:
+            continue
+        slug = (ev.get("_slug") or "").strip()
+        if not slug:
+            continue
+        dt_ini = _parse_iso_zig(ev.get("startDate"), TZ)
+        dt_fim = _parse_iso_zig(ev.get("endDate"), TZ) or dt_ini
+        if not dt_ini:
+            continue
+        ini, fim = dt_ini.date(), dt_fim.date()
+        if ini < hoje:
+            continue
+        span = (fim - ini).days
+        if span == 1 and dt_fim.hour < 12:
+            span, fim = 0, ini
+        if span <= 0 or span > MAX_DIAS_PLAUSIVEL:
+            occ = [(ini, ini + timedelta(days=1), "", "")]
+        elif span > MAX_DIAS_CONTINUO:
+            occ = [(ini, ini + timedelta(days=1), f" (Temporada até {fim.strftime('%d/%m')})", "")]
+        else:
+            occ = [(ini, fim + timedelta(days=1), "", "")]
+        loc = ev.get("location") or {}
+        if isinstance(loc, list):
+            loc = loc[0] if loc else {}
+        local_nome = html.unescape(str(loc.get("name") or "")).strip()
+        addr = loc.get("address") or {}
+        endereco = html.unescape(str(addr.get("streetAddress") if isinstance(addr, dict) else addr or "")).strip()
+        cidade = (ev.get("_cidade_nome") or "").strip()
+        local_completo = ", ".join(p for p in [local_nome, endereco] if p) or cidade
+        perf = ev.get("performer") or []
+        if isinstance(perf, dict):
+            perf = [perf]
+        lineup = [html.unescape(str(p.get("name"))).strip() for p in perf if isinstance(p, dict) and p.get("name")]
+        link = _extrair_url(ev.get("url")) or f"{SHOTGUN_BASE}/pt-br/events/{slug}"
+        chaves = {f"sg:{slug}"} | _chaves_shotgun_no_link(link)
+        nome = html.unescape(str(ev.get("name") or "Evento sem nome")).strip()
+        roles.append(_novo_role(
+            uid=f"shotgun-{slug}",
+            ids=[f"sg-{slug}"],
+            nome=nome,
+            ocorrencias=occ,
+            local_nome=local_nome,
+            cidade=cidade,
+            local_completo=local_completo,
+            lineup=lineup,
+            links=[("Ingressos (Shotgun)", link)],
+            fonte="Shotgun",
+            chaves_link=chaves,
+        ))
+    return roles
+
+
 PALAVRAS_GENERICAS = {
     "club", "clube", "apresenta", "ingressos", "desconto", "com", "festa", "the", "and", "no", "na", "em",
     "de", "do", "da", "sp", "rj", "bh", "rio", "sao", "paulo", "janeiro", "2026", "2027", "2028", "live",
@@ -614,19 +773,23 @@ def _mesclar_fonte(resultado, novos, dominio_link: str, nome_fonte: str, atualiz
         par["ids"] = par["ids"] + r["ids"]
         if atualizar_ocorrencias:
             par["ocorrencias"] = r["ocorrencias"]
+        if not par.get("lineup") and r.get("lineup"):
+            par["lineup"] = r["lineup"]
         if not any(isinstance(l, str) and dominio_link in l for _, l in par["links"]):
             par["links"] = par["links"] + r["links"]
         if nome_fonte not in par["fonte"]:
             par["fonte"] = f"{par['fonte']} + {nome_fonte}"
 
 
-def juntar(wgo, ing, zig=None):
+def juntar(wgo, ing, zig=None, sg=None):
     """Une as fontes. Quando bate, fica o rolê do WeGoOut (tem cupom e line-up)
-    com as datas da Ingresse (sessões reais, dia a dia) e os links das ticketeiras."""
+    com as datas da Ingresse (sessões reais, dia a dia), line-up da Shotgun se faltar, e os links das ticketeiras."""
     resultado = list(wgo)
     _mesclar_fonte(resultado, ing, "ingresse", "Ingresse", atualizar_ocorrencias=True)
     if zig:
         _mesclar_fonte(resultado, zig, "zig.tickets", "Zig Tickets", atualizar_ocorrencias=False)
+    if sg:
+        _mesclar_fonte(resultado, sg, "shotgun.live", "Shotgun", atualizar_ocorrencias=False)
     return resultado
 
 
@@ -755,8 +918,16 @@ def main():
     except Exception as err:
         print(f"::warning::Zig Tickets indisponível, seguindo com as demais fontes: {err}")
 
-    if not wegoout_ok and not ingresse_ok and not zig_ok:
-        raise RuntimeError("Nenhuma fonte disponível (WeGoOut, Ingresse e Zig Tickets falharam).")
+    # Shotgun Live é complementar (HTML SSR + JSON-LD; pode sofrer bloqueio anti-bot)
+    sg, shotgun_ok = [], False
+    try:
+        sg = roles_shotgun(buscar_shotgun())
+        shotgun_ok = True
+    except Exception as err:
+        print(f"::warning::Shotgun indisponível, seguindo com as demais fontes: {err}")
+
+    if not wegoout_ok and not ingresse_ok and not zig_ok and not shotgun_ok:
+        raise RuntimeError("Nenhuma fonte disponível (WeGoOut, Ingresse, Zig Tickets e Shotgun falharam).")
 
     prefixos_preservar = set()
     if not wegoout_ok:
@@ -765,8 +936,10 @@ def main():
         prefixos_preservar.add("ingresse-")
     if not zig_ok:
         prefixos_preservar.add("zig-")
+    if not shotgun_ok:
+        prefixos_preservar.add("shotgun-")
 
-    roles = juntar(wgo, ing, zig)
+    roles = juntar(wgo, ing, zig, sg)
     gerar_ics(roles, prefixos_preservar=prefixos_preservar)
 
     primeira_vez = not os.path.exists(VISTOS_FILE)
@@ -778,6 +951,7 @@ def main():
     # Primeira vez de cada fonte: carrega tudo em silêncio, sem disparar uma enxurrada de avisos
     fonte_nova_ingresse = ingresse_ok and not any(str(v).startswith("ing-") for v in vistos)
     fonte_nova_zig = zig_ok and not any(str(v).startswith("zig-") for v in vistos)
+    fonte_nova_shotgun = shotgun_ok and not any(str(v).startswith("sg-") for v in vistos)
 
     novos = [r for r in roles if not any(i in vistos for i in r["ids"])]
 
@@ -793,6 +967,8 @@ def main():
             vistos.add("ing-carga-inicial")
         if zig_ok:
             vistos.add("zig-carga-inicial")
+        if shotgun_ok:
+            vistos.add("sg-carga-inicial")
     else:
         avisar = []
         for r in roles:
@@ -803,6 +979,8 @@ def main():
                 vistos.update(r["ids"])  # carga inicial da Ingresse: silencioso
             elif fonte_nova_zig and all(str(i).startswith("zig-") for i in r["ids"]):
                 vistos.update(r["ids"])  # carga inicial da Zig: silencioso
+            elif fonte_nova_shotgun and all(str(i).startswith("sg-") for i in r["ids"]):
+                vistos.update(r["ids"])  # carga inicial da Shotgun: silencioso
             else:
                 avisar.append(r)
         if fonte_nova_ingresse:
@@ -824,6 +1002,17 @@ def main():
                 f"🎫 <b>Zig Tickets adicionada ao radar!</b>\n"
                 f"{detalhe} Daqui pra frente aviso os novos das três fontes."
             )
+        if fonte_nova_shotgun:
+            vistos.add("sg-carga-inicial")  # marca que a Shotgun já foi carregada uma vez
+            so_sg = sum(1 for r in roles if all(str(i).startswith("sg-") for i in r["ids"]))
+            detalhe = (
+                f"Entraram {so_sg} rolês exclusivos da Shotgun."
+                if so_sg else "Integração ativa (nenhum rolê exclusivo no momento)."
+            )
+            enviar_telegram(
+                f"🎫 <b>Shotgun adicionada ao radar!</b>\n"
+                f"{detalhe} Daqui pra frente aviso os novos das quatro fontes."
+            )
         for r in avisar:
             try:
                 if enviar_telegram(mensagem_novo(r)):
@@ -839,7 +1028,8 @@ def main():
         f"Concluído: {len(roles)} rolês ("
         f"{len(wgo)} WeGoOut [{'ok' if wegoout_ok else 'falhou'}], "
         f"{len(ing)} Ingresse [{'ok' if ingresse_ok else 'falhou'}], "
-        f"{len(zig)} Zig [{'ok' if zig_ok else 'falhou'}] antes de juntar), "
+        f"{len(zig)} Zig [{'ok' if zig_ok else 'falhou'}], "
+        f"{len(sg)} Shotgun [{'ok' if shotgun_ok else 'falhou'}] antes de juntar), "
         f"{len(novos)} novos."
     )
 
