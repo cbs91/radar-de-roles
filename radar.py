@@ -12,6 +12,9 @@ import requests
 API_URL = os.environ.get("WEGOOUT_API_URL") or "https://api.wegoout.com.br/api/events?future=true&page=1&perPage=9999"
 # Busca pública que o próprio site da Ingresse usa (sem chave). Não é documentada: pode mudar.
 INGRESSE_URL = "https://event-search.ingresse.com/1"
+# API pública oficial (somente leitura, sem chave) da Zig Tickets
+ZIG_URL = "https://m.zig.tickets/api/public/v1/events"
+ZIG_ESTADOS = ("SP", "RJ", "MG")
 HTTP_HEADERS = {
     "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept": "application/json",
@@ -36,6 +39,21 @@ MARCAS_ALVO = [
     r"m\.e\.g\.a|make edm great again",  # M.E.G.A.
     r"\bboma\b",
     r"so track boa",
+]
+# Slugs de organizadores da Zig Tickets que entram sempre (se estiverem nas cidades do radar)
+PRODUTORES_ZIG = {}
+# Termos específicos de eletrônica para filtrar a Zig Tickets (a API não retorna categoria/tag)
+GENEROS_ZIG = [
+    r"\btechno\b",
+    r"\b(?:tech|afro|deep|acid|progressive|melodic|electro)\s+house\b",
+    r"\bpsy\s*trance\b",
+    r"\btrance\b",
+    r"\bdrum\s*(?:and|&|n)\s*bass\b",
+    r"\bminimal\b",
+    r"\beletronic[ao]\b",
+    r"\brave\b",
+    r"\bhardstyle\b",
+    r"\bboiler\s*room\b",
 ]
 
 # Cidades no radar (sem acento e em minúsculo)
@@ -275,6 +293,19 @@ def _chaves_ingresse_no_link(link) -> set:
     return chaves
 
 
+def _chaves_zig_no_link(link) -> set:
+    """Extrai o slug do evento em links da Zig Tickets (com prefixo para não colidir com outras fontes)."""
+    link = _extrair_url(link)
+    if not link or "zig.tickets" not in link:
+        return set()
+    m = re.search(r"zig\.tickets/evento/([a-z0-9][a-z0-9-]+)", link)
+    return {f"zig:{m.group(1)}"} if m else set()
+
+
+def _chaves_no_link(link) -> set:
+    return _chaves_ingresse_no_link(link) | _chaves_zig_no_link(link)
+
+
 def buscar_wegoout():
     ultimo_erro = None
     for tentativa in range(2):
@@ -319,7 +350,7 @@ def roles_wegoout(eventos):
             cupom=ev.get("coupon_code"),
             links=links,
             fonte="WeGoOut",
-            chaves_link=_chaves_ingresse_no_link(tickets_link),
+            chaves_link=_chaves_no_link(tickets_link),
         ))
     return roles
 
@@ -418,6 +449,137 @@ def roles_ingresse(eventos, casas_wegoout):
     return roles
 
 
+def _get_zig_paginas(params_base: dict):
+    """Pagina GET /events da Zig Tickets sem usar q= (que ignora filtro de estado)."""
+    itens, pagina = [], 1
+    while pagina <= 20:
+        params = dict(params_base, page=pagina, per_page=50)
+        ultimo_erro = None
+        dados = None
+        for tentativa in range(2):
+            try:
+                r = requests.get(ZIG_URL, params=params, headers=HTTP_HEADERS, timeout=30)
+                r.raise_for_status()
+                dados = r.json()
+                break
+            except requests.RequestException as err:
+                ultimo_erro = err
+                if tentativa == 0:
+                    time.sleep(2)
+        if dados is None:
+            raise ultimo_erro
+        lote = dados.get("data") or []
+        itens.extend(lote)
+        meta = dados.get("meta") or {}
+        last_page = meta.get("last_page") or pagina
+        if not lote or pagina >= last_page:
+            break
+        pagina += 1
+        time.sleep(0.3)
+    return itens
+
+
+def buscar_zig():
+    """Baixa eventos futuros da API pública oficial da Zig Tickets para os estados e organizadores alvo."""
+    por_id = {}
+    for uf in ZIG_ESTADOS:
+        for ev in _get_zig_paginas({"state": uf}):
+            if ev.get("id") is not None:
+                por_id[ev["id"]] = ev
+    for slug_org in PRODUTORES_ZIG:
+        for ev in _get_zig_paginas({"organization": slug_org}):
+            if ev.get("id") is not None:
+                ev["_produtor_zig"] = slug_org
+                por_id[ev["id"]] = ev
+    return list(por_id.values())
+
+
+def _eh_eletronica_zig(ev, casas_wegoout):
+    titulo = normalizar(ev.get("name") or "")
+    if re.search(r"^(?:teste|test)\b|\bteste\s*-", titulo):
+        return False
+    if ev.get("_produtor_zig") in PRODUTORES_ZIG:
+        return True
+    if any(re.search(p, titulo) for p in MARCAS_ALVO):
+        return True
+    if any(re.search(p, titulo) for p in GENEROS_ZIG):
+        return True
+    local = normalizar((ev.get("location") or {}).get("name") or "")
+    if local and any(re.search(r"\b" + re.escape(casa) + r"\b", local) for casa in CASAS_ALVO):
+        return True
+    return bool(local) and local in casas_wegoout
+
+
+def _parse_iso_zig(texto, tz):
+    if not texto:
+        return None
+    try:
+        dt = datetime.fromisoformat(str(texto).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=tz)
+    return dt.astimezone(tz)
+
+
+def roles_zig(eventos, casas_wegoout):
+    hoje = datetime.now(TZ).date()
+    roles = []
+    for ev in eventos:
+        if ev.get("is_closed") or ev.get("is_online"):
+            continue
+        status = normalizar(ev.get("status") or "")
+        if status and status in {"cancelado", "canceled", "encerrado", "inativo", "draft", "rascunho"}:
+            continue
+        loc = ev.get("location") or {}
+        cidade = (loc.get("city") or "").strip()
+        if normalizar(cidade) not in CIDADES_ALVO:
+            continue
+        if not _eh_eletronica_zig(ev, casas_wegoout):
+            continue
+        try:
+            tz = ZoneInfo(ev.get("timezone") or "America/Sao_Paulo")
+        except Exception:
+            tz = TZ
+        dt_ini = _parse_iso_zig(ev.get("starts_at"), tz)
+        dt_fim = _parse_iso_zig(ev.get("ends_at"), tz) or dt_ini
+        if not dt_ini:
+            continue
+        ini, fim = dt_ini.date(), dt_fim.date()
+        if ini < hoje:
+            continue
+        span = (fim - ini).days
+        if span == 1 and dt_fim.hour < 12:
+            span, fim = 0, ini
+        if span <= 0 or span > MAX_DIAS_PLAUSIVEL:
+            occ = [(ini, ini + timedelta(days=1), "", "")]
+        elif span > MAX_DIAS_CONTINUO:
+            occ = [(ini, ini + timedelta(days=1), f" (Temporada até {fim.strftime('%d/%m')})", "")]
+        else:
+            occ = [(ini, fim + timedelta(days=1), "", "")]
+        slug = (ev.get("slug") or "").strip()
+        link = _extrair_url(ev.get("url")) or (f"https://m.zig.tickets/evento/{slug}" if slug else "")
+        chaves = _chaves_zig_no_link(link)
+        if slug:
+            chaves.add(f"zig:{slug}")
+        local_nome = (loc.get("name") or "").strip()
+        endereco = (loc.get("formatted_address") or "").strip()
+        local_completo = ", ".join(p for p in [local_nome, endereco] if p) or cidade
+        roles.append(_novo_role(
+            uid=f"zig-{ev['id']}",
+            ids=[f"zig-{ev['id']}"],
+            nome=ev.get("name") or "Evento sem nome",
+            ocorrencias=occ,
+            local_nome=local_nome,
+            cidade=cidade,
+            local_completo=local_completo,
+            links=[("Ingressos (Zig)", link)] if link else [],
+            fonte="Zig Tickets",
+            chaves_link=chaves,
+        ))
+    return roles
+
+
 PALAVRAS_GENERICAS = {
     "club", "clube", "apresenta", "ingressos", "desconto", "com", "festa", "the", "and", "no", "na", "em",
     "de", "do", "da", "sp", "rj", "bh", "rio", "sao", "paulo", "janeiro", "2026", "2027", "2028", "live",
@@ -442,20 +604,29 @@ def mesmo_role(a, b):
     return local_igual and nome_igual
 
 
-def juntar(wgo, ing):
-    """Une as fontes. Quando bate, fica o rolê do WeGoOut (tem cupom e line-up)
-    com as datas da Ingresse (sessões reais, dia a dia) e o link dela."""
-    resultado = list(wgo)
-    for r in ing:
-        par = next((w for w in wgo if mesmo_role(w, r)), None)
+def _mesclar_fonte(resultado, novos, dominio_link: str, nome_fonte: str, atualizar_ocorrencias: bool = False):
+    base = list(resultado)
+    for r in novos:
+        par = next((w for w in base if mesmo_role(w, r)), None)
         if par is None:
             resultado.append(r)
             continue
         par["ids"] = par["ids"] + r["ids"]
-        par["ocorrencias"] = r["ocorrencias"]
-        if not any(isinstance(l, str) and "ingresse" in l for _, l in par["links"]):
+        if atualizar_ocorrencias:
+            par["ocorrencias"] = r["ocorrencias"]
+        if not any(isinstance(l, str) and dominio_link in l for _, l in par["links"]):
             par["links"] = par["links"] + r["links"]
-        par["fonte"] = "WeGoOut + Ingresse"
+        if nome_fonte not in par["fonte"]:
+            par["fonte"] = f"{par['fonte']} + {nome_fonte}"
+
+
+def juntar(wgo, ing, zig=None):
+    """Une as fontes. Quando bate, fica o rolê do WeGoOut (tem cupom e line-up)
+    com as datas da Ingresse (sessões reais, dia a dia) e os links das ticketeiras."""
+    resultado = list(wgo)
+    _mesclar_fonte(resultado, ing, "ingresse", "Ingresse", atualizar_ocorrencias=True)
+    if zig:
+        _mesclar_fonte(resultado, zig, "zig.tickets", "Zig Tickets", atualizar_ocorrencias=False)
     return resultado
 
 
@@ -463,9 +634,9 @@ def juntar(wgo, ing):
 # Saídas: agenda.ics e Telegram
 # ---------------------------------------------------------------------------
 
-def _vevents_wegoout_preservados(roles_atuais: list) -> list:
-    """Se o WeGoOut falhar, preserva na agenda.ics os VEVENTs futuros do WeGoOut já salvos."""
-    if not os.path.exists(ICS_FILE):
+def _vevents_preservados(roles_atuais: list, prefixos_preservar: set) -> list:
+    """Se alguma fonte falhar, preserva na agenda.ics os VEVENTs futuros dela já salvos."""
+    if not prefixos_preservar or not os.path.exists(ICS_FILE):
         return []
     hoje_str = datetime.now(TZ).date().strftime("%Y%m%d")
     chaves_atuais = set()
@@ -479,22 +650,23 @@ def _vevents_wegoout_preservados(roles_atuais: list) -> list:
 
     preservados = []
     for bloco in re.findall(r"BEGIN:VEVENT[\s\S]*?END:VEVENT", conteudo):
-        if "\nUID:wegoout-" not in f"\n{bloco}":
+        bloco_com_nl = f"\n{bloco}"
+        if not any(f"\nUID:{pref}" in bloco_com_nl for pref in prefixos_preservar):
             continue
         m_fim = re.search(r"DTEND(?:;[^:]*)?:(\d{8})", bloco)
         if m_fim and m_fim.group(1) <= hoje_str:
             continue
         if chaves_atuais:
             urls = re.findall(r"https?://[^\s\\]+", bloco)
-            if any(_chaves_ingresse_no_link(u) & chaves_atuais for u in urls):
+            if any(_chaves_no_link(u) & chaves_atuais for u in urls):
                 continue
         preservados.extend(bloco.splitlines())
     return preservados
 
 
-def gerar_ics(roles: list, preservar_wegoout: bool = False):
+def gerar_ics(roles: list, prefixos_preservar=None):
     os.makedirs(os.path.dirname(ICS_FILE), exist_ok=True)
-    extras = _vevents_wegoout_preservados(roles) if preservar_wegoout else []
+    extras = _vevents_preservados(roles, set(prefixos_preservar or ()))
     linhas = [
         "BEGIN:VCALENDAR",
         "VERSION:2.0",
@@ -562,23 +734,40 @@ def main():
         wgo = roles_wegoout(filtrados)
         wegoout_ok = True
     except Exception as err:
-        print(f"::warning::WeGoOut indisponível, seguindo só com Ingresse: {err}")
+        print(f"::warning::WeGoOut indisponível, seguindo com as demais fontes: {err}")
 
-    # Ingresse é complementar: se falhar, o radar segue só com o WeGoOut
+    casas_wegoout = {normalizar((ev.get("location") or {}).get("name") or "") for ev in todos}
+    casas_wegoout.discard("")
+
+    # Ingresse é complementar: se falhar, o radar segue com as outras fontes
     ing, ingresse_ok = [], False
     try:
-        casas_wegoout = {normalizar((ev.get("location") or {}).get("name") or "") for ev in todos}
-        casas_wegoout.discard("")
         ing = roles_ingresse(buscar_ingresse(), casas_wegoout)
         ingresse_ok = True
     except Exception as err:
-        print(f"::warning::Ingresse indisponível, seguindo só com WeGoOut: {err}")
+        print(f"::warning::Ingresse indisponível, seguindo com as demais fontes: {err}")
 
-    if not wegoout_ok and not ingresse_ok:
-        raise RuntimeError("Nenhuma fonte disponível (WeGoOut e Ingresse falharam).")
+    # Zig Tickets é complementar (API pública oficial)
+    zig, zig_ok = [], False
+    try:
+        zig = roles_zig(buscar_zig(), casas_wegoout)
+        zig_ok = True
+    except Exception as err:
+        print(f"::warning::Zig Tickets indisponível, seguindo com as demais fontes: {err}")
 
-    roles = juntar(wgo, ing)
-    gerar_ics(roles, preservar_wegoout=not wegoout_ok)
+    if not wegoout_ok and not ingresse_ok and not zig_ok:
+        raise RuntimeError("Nenhuma fonte disponível (WeGoOut, Ingresse e Zig Tickets falharam).")
+
+    prefixos_preservar = set()
+    if not wegoout_ok:
+        prefixos_preservar.add("wegoout-")
+    if not ingresse_ok:
+        prefixos_preservar.add("ingresse-")
+    if not zig_ok:
+        prefixos_preservar.add("zig-")
+
+    roles = juntar(wgo, ing, zig)
+    gerar_ics(roles, prefixos_preservar=prefixos_preservar)
 
     primeira_vez = not os.path.exists(VISTOS_FILE)
     vistos = set()
@@ -588,6 +777,7 @@ def main():
 
     # Primeira vez de cada fonte: carrega tudo em silêncio, sem disparar uma enxurrada de avisos
     fonte_nova_ingresse = ingresse_ok and not any(str(v).startswith("ing-") for v in vistos)
+    fonte_nova_zig = zig_ok and not any(str(v).startswith("zig-") for v in vistos)
 
     novos = [r for r in roles if not any(i in vistos for i in r["ids"])]
 
@@ -601,14 +791,18 @@ def main():
             vistos.update(r["ids"])
         if ingresse_ok:
             vistos.add("ing-carga-inicial")
+        if zig_ok:
+            vistos.add("zig-carga-inicial")
     else:
         avisar = []
         for r in roles:
             ja_visto = any(i in vistos for i in r["ids"])
             if ja_visto:
-                vistos.update(r["ids"])  # ex.: rolê já avisado pelo WeGoOut que agora também bateu na Ingresse
+                vistos.update(r["ids"])  # ex.: rolê já avisado em uma fonte que agora bateu em outra
             elif fonte_nova_ingresse and all(str(i).startswith("ing-") for i in r["ids"]):
                 vistos.update(r["ids"])  # carga inicial da Ingresse: silencioso
+            elif fonte_nova_zig and all(str(i).startswith("zig-") for i in r["ids"]):
+                vistos.update(r["ids"])  # carga inicial da Zig: silencioso
             else:
                 avisar.append(r)
         if fonte_nova_ingresse:
@@ -618,6 +812,17 @@ def main():
                 f"🎫 <b>Ingresse adicionada ao radar!</b>\n"
                 f"Entraram {so_ingresse} rolês que o WeGoOut não tinha. "
                 f"Daqui pra frente aviso os novos das duas fontes."
+            )
+        if fonte_nova_zig:
+            vistos.add("zig-carga-inicial")  # marca que a Zig já foi carregada uma vez
+            so_zig = sum(1 for r in roles if all(str(i).startswith("zig-") for i in r["ids"]))
+            detalhe = (
+                f"Entraram {so_zig} rolês exclusivos da Zig."
+                if so_zig else "Integração ativa (nenhum rolê exclusivo no momento)."
+            )
+            enviar_telegram(
+                f"🎫 <b>Zig Tickets adicionada ao radar!</b>\n"
+                f"{detalhe} Daqui pra frente aviso os novos das três fontes."
             )
         for r in avisar:
             try:
@@ -631,8 +836,11 @@ def main():
         json.dump(sorted(vistos, key=lambda v: (isinstance(v, str), str(v).zfill(12))), f, indent=2)
 
     print(
-        f"Concluído: {len(roles)} rolês ({len(wgo)} WeGoOut [{'ok' if wegoout_ok else 'falhou'}], "
-        f"{len(ing)} Ingresse [{'ok' if ingresse_ok else 'falhou'}] antes de juntar), {len(novos)} novos."
+        f"Concluído: {len(roles)} rolês ("
+        f"{len(wgo)} WeGoOut [{'ok' if wegoout_ok else 'falhou'}], "
+        f"{len(ing)} Ingresse [{'ok' if ingresse_ok else 'falhou'}], "
+        f"{len(zig)} Zig [{'ok' if zig_ok else 'falhou'}] antes de juntar), "
+        f"{len(novos)} novos."
     )
 
 
