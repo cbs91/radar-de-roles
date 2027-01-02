@@ -5,7 +5,7 @@ X-WR-CALNAME:Radar Eletrônica
 X-WR-TIMEZONE:America/Sao_Paulo
 BEGIN:VEVENT
 UID:wegoout-1942-20261226@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Réveillon Mar D'Paraty - Ingressos disponíveis (26/12)
@@ -15,7 +15,7 @@ DESCRIPTION:Line-up: Ashibah\nIngressos: https://bit.ly/mardparaty\nDetalhe
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1942-20261227@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:Réveillon Mar D'Paraty - Ingressos disponíveis (27/12)
@@ -25,7 +25,7 @@ DESCRIPTION:Line-up: Ashibah\nIngressos: https://bit.ly/mardparaty\nDetalhe
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1942-20261229@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Réveillon Mar D'Paraty - Ingressos disponíveis (29/12)
@@ -35,7 +35,7 @@ DESCRIPTION:Line-up: Ashibah\nIngressos: https://bit.ly/mardparaty\nDetalhe
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1942-20261231@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Réveillon Mar D'Paraty - Ingressos disponíveis (31/12)
@@ -45,7 +45,7 @@ DESCRIPTION:Line-up: Ashibah\nIngressos: https://bit.ly/mardparaty\nDetalhe
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1942-20270102@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Réveillon Mar D'Paraty - Ingressos disponíveis (02/01)
@@ -55,7 +55,7 @@ DESCRIPTION:Line-up: Ashibah\nIngressos: https://bit.ly/mardparaty\nDetalhe
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1954@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Réveillon Cheers 2027 - Ingressos com desconto
@@ -64,28 +64,8 @@ DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
  .com.br/eventos/reveillon-cheers\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
-UID:wegoout-1955@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Festa Raro RJ - Ingressos com desconto
-LOCATION:Museu do Amanhã\, Praça Mauá\, 1\, Centro\, Rio de Janeiro\, RJ
-DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
- .com.br/eventos/festa-raro\nFonte: WeGoOut
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110938-20270101@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (01/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
- 258-abe4-924a79c0cbe8/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
 UID:ingresse-110938-20270102@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (02/01)
@@ -95,7 +75,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270103@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (03/01)
@@ -105,7 +85,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270104@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (04/01)
@@ -115,7 +95,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270105@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (05/01)
@@ -125,7 +105,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270106@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (06/01)
@@ -135,7 +115,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270107@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (07/01)
@@ -145,7 +125,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270108@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (08/01)
@@ -155,7 +135,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270109@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (09/01)
@@ -165,7 +145,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270110@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (10/01)
@@ -175,7 +155,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270111@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (11/01)
@@ -185,7 +165,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270112@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (12/01)
@@ -195,7 +175,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270113@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (13/01)
@@ -205,7 +185,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270114@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (14/01)
@@ -215,7 +195,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270115@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (15/01)
@@ -225,7 +205,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270116@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (16/01)
@@ -235,7 +215,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270117@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (17/01)
@@ -245,7 +225,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270118@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (18/01)
@@ -255,7 +235,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270121@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (21/01)
@@ -265,7 +245,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270122@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (22/01)
@@ -275,7 +255,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270123@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (23/01)
@@ -285,7 +265,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270124@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (24/01)
@@ -295,7 +275,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270125@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (25/01)
@@ -305,7 +285,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270128@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (28/01)
@@ -315,7 +295,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270129@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (29/01)
@@ -325,7 +305,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270130@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (30/01)
@@ -335,7 +315,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110938-20270131@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Grupo de Vans - Parque Maeda - Janeiro 2027 (31/01)
@@ -344,289 +324,8 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e9d71001-a2ab-4
  258-abe4-924a79c0cbe8/tickets\nFonte: Ingresse
 END:VEVENT
 BEGIN:VEVENT
-UID:ingresse-110905@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:GÁVEA SAMBA CLUBE
-LOCATION:Villa Gávea\, Rua Vice-Governador Rúbens Berardo\, 100\, Rio de 
- Janeiro\, RJ
-DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/gavea-samba-club
- e-16-01-1796297601574-1796328114305\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270101@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (01/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270102@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (02/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270103@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (03/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270104@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (04/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270105@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (05/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270106@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (06/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270107@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (07/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270108@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (08/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270109@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (09/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270110@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (10/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270111@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (11/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270112@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (12/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270113@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (13/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270114@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (14/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270115@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (15/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270116@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (16/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270117@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (17/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270118@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (18/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270121@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (21/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270122@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270122
-DTEND;VALUE=DATE:20270123
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (22/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270123@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (23/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270124@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (24/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270125@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (25/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270128@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (28/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270129@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (29/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270130@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (30/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
-UID:ingresse-110939-20270131@radar-eletronica
-DTSTAMP:20270101T183959Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (31/01)
-LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
-DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
- 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
-END:VEVENT
-BEGIN:VEVENT
 UID:wegoout-2035@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Kasablanca no Templo Rio - Ingressos com desconto
@@ -638,7 +337,7 @@ DESCRIPTION:Line-up: Kasablanca\, From House To Disco\nIngressos: https://b
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110697@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Laroc Guarujá apresenta: Mochakk
@@ -649,7 +348,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/234a2b2b-cb19-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-756@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Leo Janeiro & Simo Not Simon no D-Edge Rio - Ingressos com desconto
@@ -660,8 +359,268 @@ DESCRIPTION:Line-up: simo not simon\, Leo Janeiro\, Phonique\nIngressos: ht
  out.com.br/eventos/d-edge-rio-simo-not-simon\nFonte: WeGoOut
 END:VEVENT
 BEGIN:VEVENT
+UID:ingresse-110939-20270102@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (02/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270103@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (03/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270104@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (04/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270105@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (05/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270106@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (06/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270107@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (07/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270108@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (08/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270109@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (09/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270110@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (10/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270111@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (11/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270112@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (12/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270113@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (13/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270114@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (14/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270115@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (15/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270116@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (16/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270117@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (17/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270118@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (18/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270121@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (21/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270122@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (22/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270123@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (23/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270124@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (24/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270125@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (25/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270128@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (28/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270129@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (29/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270130@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (30/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
+UID:ingresse-110939-20270131@radar-eletronica
+DTSTAMP:20270102T171318Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Parque Maeda - Passaporte - Janeiro 2027 (31/01)
+LOCATION:Parque Maeda\, Rod. Dep. Archimedes Lammoglia\, Km 18\, Itu\, SP
+DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/38aa7bfe-4bdb-4
+ 55e-a899-cdfdf659a7ad/tickets\nFonte: Ingresse
+END:VEVENT
+BEGIN:VEVENT
 UID:wegoout-2002@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Rio Folia - Ingressos com desconto
@@ -671,7 +630,7 @@ DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-111159@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:WELCOME 2027 | HIGH CLUB SP
@@ -681,7 +640,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/bad7e878-a3bc-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-797-20270103@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Arena Guarujá - Ingressos com desconto (03/01)
@@ -691,7 +650,7 @@ DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-797-20270110@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Arena Guarujá - Ingressos com desconto (10/01)
@@ -701,7 +660,7 @@ DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-797-20270117@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Arena Guarujá - Ingressos com desconto (17/01)
@@ -711,7 +670,7 @@ DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-797-20270122@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Arena Guarujá - Ingressos com desconto (22/01)
@@ -721,7 +680,7 @@ DESCRIPTION:Ingressos: https://bit.ly/q2festasRJ\nDetalhes: https://wegoout
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1975@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:S.O.S com Mochakk no Museu do Amanhã RJ - Ingressos com desconto
@@ -732,7 +691,7 @@ DESCRIPTION:Line-up: Mochakk\, ANNA\, Analu\, JORD\, Fancy Inc\nIngressos:
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110845@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:ENCONTRIN DAS QUINTAS
@@ -743,7 +702,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/encontrin-das-qu
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110737@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ame Club apresenta: Bob Moses & Kasablanca
@@ -753,7 +712,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/6fced77d-fe52-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2127@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Casa Bonita no D-Edge Rio - Ingressos com desconto
@@ -765,7 +724,7 @@ DESCRIPTION:Line-up: Brisotti\, Viot\nIngressos: https://www.blueticket.com
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110973@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Crema Club: 08.01
@@ -775,7 +734,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/crema-club-08-01
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110866@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:GÁVEA SAMBA CLUBE
@@ -786,7 +745,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/gavea-samba-club
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2036@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Bob Moses no Templo Rio - Ingressos com desconto
@@ -798,7 +757,7 @@ DESCRIPTION:Line-up: Bob Moses\, Fahlberg\, Carol Fávero\nIngressos: https
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110974@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Crema Club apresenta: CACTUNES ALL NIGHT LONG  09.01
@@ -808,7 +767,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/crema-club-apres
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2128@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Emi Galvan no D-Edge Rio - Ingressos com desconto
@@ -820,7 +779,7 @@ DESCRIPTION:Line-up: Emi Galvan\nIngressos: https://www.blueticket.com.br/e
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110715@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Rio  Guetho Square
@@ -831,7 +790,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/rio-guetho-squar
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-111116@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:TEMPORADA DE VERÃO PRAINHA CLUB – PAGODE DO CORUJA COM SUEL
@@ -841,7 +800,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/pagode-do-coruja
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110891@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:ENCONTRIN DAS QUINTAS
@@ -852,7 +811,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/encontrin-das-qu
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-111150@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:AFTER GLOW | HIGH CLUB | BDAY TITTO
@@ -862,7 +821,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/cc299c97-5edf-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110975@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Crema Club: 15.01
@@ -872,7 +831,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/crema-club-15-01
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110867@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:GÁVEA SAMBA CLUBE
@@ -883,7 +842,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/gavea-samba-club
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1944@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:System of a Down e Faith No More no Brasil 2027 - Ingressos
@@ -895,7 +854,7 @@ DESCRIPTION:Ingressos: https://buyticketbrasil.com/event/systemofadownefait
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1565@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Toman no D-Edge Rio - Ingressos com desconto
@@ -907,7 +866,7 @@ DESCRIPTION:Ingressos: https://www.blueticket.com.br/evento/42598?c=wegoout
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110976@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Crema Club apresenta: SUNSET SESSIONS 16.01
@@ -917,7 +876,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/55cfc87d-0c2c-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-184@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:D-Edge Nave com DJ Marky - Ingressos com desconto
@@ -929,7 +888,7 @@ DESCRIPTION:Line-up: DJ Marky\nIngressos: https://embedstore.ingresse.com/t
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2121@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:MC Davi no Caos Campinas - Ingressos com desconto
@@ -942,7 +901,7 @@ DESCRIPTION:Ingressos: https://ticketimediato.com/product/details/caos-apre
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-518@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Os Gêmeos & Quebra Coco no D-Edge Rio - Ingressos com desconto
@@ -954,7 +913,7 @@ DESCRIPTION:Ingressos: https://www.blueticket.com.br/evento/42599?c=wegoout
 END:VEVENT
 BEGIN:VEVENT
 UID:zig-30116@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:SIBC em São Paulo  - Janeiro 2027
@@ -965,7 +924,7 @@ DESCRIPTION:Ingressos (Zig): https://m.zig.tickets/evento/sibc-em-sao-paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2053@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Âme Live no Templo Rio - Ingressos com desconto
@@ -977,7 +936,7 @@ DESCRIPTION:Line-up: Âme\, Joyce Muniz\nIngressos: https://bit.ly/templo16
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1369@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Sundayz São Paulo com Dubdogz - Ingressos com desconto
@@ -990,7 +949,7 @@ DESCRIPTION:Line-up: Dubdogz\nIngressos: https://bit.ly/sundayz27\nDetalhes
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-270@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Warehouse
@@ -1001,7 +960,7 @@ DESCRIPTION:Ingressos: https://shotgun.live/events/warehouse-presents\nDeta
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-111003@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:BLOCKPARTY
@@ -1012,7 +971,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/block-party\nFon
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110923@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:ENCONTRIN DAS QUINTAS
@@ -1023,7 +982,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/encontrin-das-qu
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-111275@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Crema Club: 22.01
@@ -1034,7 +993,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/a24696fd-d56d-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110894@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:GÁVEA SAMBA CLUBE
@@ -1045,7 +1004,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/gavea-samba-club
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1384@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Ratier & Radio Slave no D-Edge Rio - Ingressos com desconto
@@ -1057,7 +1016,7 @@ DESCRIPTION:Line-up: Ratier\nIngressos: https://www.blueticket.com.br/event
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-108424@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:BLOQUINHO DA JOY - RIO DE JANEIRO
@@ -1067,7 +1026,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/bloquinho-da-joy
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110977@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Crema Club: 23.01
@@ -1077,7 +1036,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/crema-club-23-01
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2122@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Hail The Light com Orbe e Sol Ortega no Caos Campinas - Ingressos c
@@ -1091,7 +1050,7 @@ DESCRIPTION:Ingressos: https://ticketimediato.com/product/details/caos-x-ha
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2037@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Hernan Cattaneo no Templo Rio - Ingressos com desconto
@@ -1103,7 +1062,7 @@ DESCRIPTION:Line-up: Hernan Cattaneo\nIngressos: https://bit.ly/templo2301\
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110958@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Laroc Guarujá apresenta: Rewind 2027
@@ -1114,7 +1073,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/56d0318f-46bb-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-111274@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Crema Club: 24.01
@@ -1125,7 +1084,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/56715f6e-891f-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-96736@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:DJ SPINNA :: 28/01/2027
@@ -1135,7 +1094,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/c253820c-4770-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110893@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:ENCONTRIN DAS QUINTAS
@@ -1146,7 +1105,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/encontrin-das-qu
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1489@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Blazy no D-Edge Rio - Ingressos com desconto
@@ -1158,7 +1117,7 @@ DESCRIPTION:Line-up: Blazy\nIngressos: https://www.blueticket.com.br/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110978@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Crema Club: 29.01
@@ -1168,7 +1127,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/crema-club-29-01
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110910@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:GÁVEA SAMBA CLUBE
@@ -1179,7 +1138,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/gavea-samba-club
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110979@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Crema Club: 30.01
@@ -1189,7 +1148,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/crema-club-30-01
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-555@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:EPIC by DJ Meme no D-Edge Rio - Ingressos com desconto
@@ -1201,7 +1160,7 @@ DESCRIPTION:Line-up: DJ MEME\nIngressos: https://www.blueticket.com.br/even
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1214@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Funkbox Carnaval RJ - Ingressos com desconto
@@ -1211,7 +1170,7 @@ DESCRIPTION:Ingressos: https://bit.ly/funkboxRJ\nDetalhes: https://wegoout.
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-319@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:BOMA no Carnaval do RJ - Ingressos com desconto
@@ -1223,7 +1182,7 @@ DESCRIPTION:Ingressos: https://bit.ly/bomacrj1202\nDetalhes: https://wegoou
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2129@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Glitterbox no D-Edge Rio - Ingressos com desconto
@@ -1234,7 +1193,7 @@ DESCRIPTION:Line-up: DJ Marky\, Aline Rocha\, Leo Janeiro\nIngressos: https
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-138@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:We Make Better Days Carnaval RJ - Ingressos com desconto
@@ -1244,7 +1203,7 @@ DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/carnaval-we-make-bett
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-68-20270206@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Ame Laroc Festival 2027 (06/02)
@@ -1259,7 +1218,7 @@ DESCRIPTION:Line-up: Armin Van Buuren\, Alesso\, Bob Sinclar\, Gordo\, Gryf
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-68-20270208@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Ame Laroc Festival 2027 (08/02)
@@ -1274,7 +1233,7 @@ DESCRIPTION:Line-up: Armin Van Buuren\, Alesso\, Bob Sinclar\, Gordo\, Gryf
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110436@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:BOMA PRESENTS: PEGGY GOU & CHRIS STASSY
@@ -1284,7 +1243,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/a8a975e3-d652-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1378@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Bloco das Gaúchas Carnaval RJ - Ingressos com desconto
@@ -1294,7 +1253,7 @@ DESCRIPTION:Ingressos: https://bit.ly/bgcarnarj27\nDetalhes: https://wegoou
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110616@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:CARNALAGOA 2027
@@ -1305,7 +1264,7 @@ DESCRIPTION:Ingressos (Ingresse): https://www.ingresse.com/carna-lagoa2027\
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1945-20270206@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Camarote Bar Brahma 2027 - Carnaval SP (06/02)
@@ -1317,7 +1276,7 @@ DESCRIPTION:Ingressos: https://cart.totalacesso.com/camarotebarbrahma2027\n
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1945-20270207@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Camarote Bar Brahma 2027 - Carnaval SP (07/02)
@@ -1329,7 +1288,7 @@ DESCRIPTION:Ingressos: https://cart.totalacesso.com/camarotebarbrahma2027\n
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1945-20270213@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Camarote Bar Brahma 2027 - Carnaval SP (13/02)
@@ -1341,7 +1300,7 @@ DESCRIPTION:Ingressos: https://cart.totalacesso.com/camarotebarbrahma2027\n
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2119-20270206@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Camarote Milênio 2027 - Ingressos com desconto (06/02)
@@ -1352,7 +1311,7 @@ DESCRIPTION:Ingressos: https://bit.ly/camarotemilenio\nDetalhes: https://we
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2119-20270207@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Camarote Milênio 2027 - Ingressos com desconto (07/02)
@@ -1363,7 +1322,7 @@ DESCRIPTION:Ingressos: https://bit.ly/camarotemilenio\nDetalhes: https://we
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2119-20270213@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Camarote Milênio 2027 - Ingressos com desconto (13/02)
@@ -1374,7 +1333,7 @@ DESCRIPTION:Ingressos: https://bit.ly/camarotemilenio\nDetalhes: https://we
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110987@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Carnaval Gop Tun 2027 - São Paulo
@@ -1385,7 +1344,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/434e05ab-7e80-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110877@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Carnaval Selvagem 2027
@@ -1395,7 +1354,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/0de84ce6-3d33-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2043@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Esbórnia Carnaval RJ - Ingressos com desconto
@@ -1405,7 +1364,7 @@ DESCRIPTION:Ingressos: https://bit.ly/esbornia-carnavalrj27\nDetalhes: http
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-221@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Isso Não é Uma Festa RJ Carnaval - Ingressos com desconto
@@ -1415,7 +1374,7 @@ DESCRIPTION:Ingressos: https://bit.ly/nef27\nDetalhes: https://wegoout.com.
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110728-20270206@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Odisséia Carnaval :: 2027 (06/02)
@@ -1426,7 +1385,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/f417f095-5b99-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110728-20270208@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Odisséia Carnaval :: 2027 (08/02)
@@ -1437,7 +1396,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/f417f095-5b99-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110728-20270209@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Odisséia Carnaval :: 2027 (09/02)
@@ -1448,7 +1407,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/f417f095-5b99-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1483-20270206@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Odisséia Carnaval em SP - Ingressos com desconto (06/02)
@@ -1460,7 +1419,7 @@ DESCRIPTION:Line-up: Max Styler\, Beltran\, Mau P\, Volkoder\nIngressos: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1483-20270208@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Odisséia Carnaval em SP - Ingressos com desconto (08/02)
@@ -1472,7 +1431,7 @@ DESCRIPTION:Line-up: Max Styler\, Beltran\, Mau P\, Volkoder\nIngressos: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1483-20270209@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Odisséia Carnaval em SP - Ingressos com desconto (09/02)
@@ -1484,7 +1443,7 @@ DESCRIPTION:Line-up: Max Styler\, Beltran\, Mau P\, Volkoder\nIngressos: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2038@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Armin Van Buuren no Templo Rio - Ingressos com desconto
@@ -1496,7 +1455,7 @@ DESCRIPTION:Line-up: Armin Van Buuren\, Cat Dealers\nIngressos: https://bit
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110437@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:BOMA PRESENTS: ADRIATIQUE & BEN STERLING
@@ -1506,7 +1465,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/1d04454a-fc01-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-134-20270207@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Camarote N1 Sapucaí - Ingressos com desconto (07/02)
@@ -1517,7 +1476,7 @@ DESCRIPTION:Ingressos: https://bit.ly/camaroten127\nDetalhes: https://wegoo
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-134-20270208@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Camarote N1 Sapucaí - Ingressos com desconto (08/02)
@@ -1528,7 +1487,7 @@ DESCRIPTION:Ingressos: https://bit.ly/camaroten127\nDetalhes: https://wegoo
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-134-20270209@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Camarote N1 Sapucaí - Ingressos com desconto (09/02)
@@ -1539,7 +1498,7 @@ DESCRIPTION:Ingressos: https://bit.ly/camaroten127\nDetalhes: https://wegoo
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-134-20270213@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Camarote N1 Sapucaí - Ingressos com desconto (13/02)
@@ -1550,7 +1509,7 @@ DESCRIPTION:Ingressos: https://bit.ly/camaroten127\nDetalhes: https://wegoo
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-257@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Carnaval 415 com Vintage Culture
@@ -1562,7 +1521,7 @@ DESCRIPTION:Line-up: Vintage Culture\, Max Styler\, Illusionize\, Doozie\nI
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-215-20270207@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Carnaval na Cidade SP - CarnaUOL (07/02)
@@ -1573,7 +1532,7 @@ DESCRIPTION:Ingressos: https://bit.ly/cnc27\nDetalhes: https://wegoout.com.
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-215-20270208@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Carnaval na Cidade SP - CarnaUOL (08/02)
@@ -1584,7 +1543,7 @@ DESCRIPTION:Ingressos: https://bit.ly/cnc27\nDetalhes: https://wegoout.com.
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-215-20270213@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Carnaval na Cidade SP - CarnaUOL (13/02)
@@ -1595,7 +1554,7 @@ DESCRIPTION:Ingressos: https://bit.ly/cnc27\nDetalhes: https://wegoout.com.
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110360@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:BAILE DA SYON CARNAVAL | FULL OPEN BAR
@@ -1605,7 +1564,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/150f851e-9c32-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110438@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:BOMA PRESENTS: MICHAEL BIBI\, DENNIS CRUZ & MAU P
@@ -1615,7 +1574,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/f3462fae-31b4-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1219@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Baile da Syon Carnaval RJ - Ingressos com desconto
@@ -1625,7 +1584,7 @@ DESCRIPTION:Line-up: Syon Trio\nIngressos: https://bit.ly/syon-carnarj\nDet
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-111052@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:DANADO 2027 | CARNAVAL HIGH CLUB SP
@@ -1635,7 +1594,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/f815c09d-acf2-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-909@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Majestique Carnaval RJ - Ingressos com desconto
@@ -1645,7 +1604,7 @@ DESCRIPTION:Ingressos: https://bit.ly/majestique27\nDetalhes: https://wegoo
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2055@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:SubaJovem Carnaval RJ - Ingressos com desconto
@@ -1655,7 +1614,7 @@ DESCRIPTION:Ingressos: https://bit.ly/SUBA-RJ\nDetalhes: https://wegoout.co
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110439@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:BOMA PRESENTS: FISHER & MOCHAKK
@@ -1665,7 +1624,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/630b17b0-7e2b-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-416@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:CarnaRARA 2027 - Ingressos com desconto
@@ -1675,7 +1634,7 @@ DESCRIPTION:Line-up: Seth Troxler\nIngressos: https://bit.ly/carnarara2027\
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110440@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:BOMA PRESENTS: VINTAGE CULTURE & FRANKY RIZARDO
@@ -1685,7 +1644,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/cd91f400-3326-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-2058@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Festa Água Viva Carnaval 2027 RJ - Ingressos com desconto
@@ -1696,7 +1655,7 @@ DESCRIPTION:Line-up: DJ Tennis\nIngressos: https://www.sympla.com.br/evento
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1517@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Mandacaru com Nattan no RJ - Ingressos com desconto
@@ -1706,7 +1665,7 @@ DESCRIPTION:Ingressos: https://bit.ly/mandacaru-carnarj\nDetalhes: https://
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110441@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:BOMA PRESENTS: DAWN PATROL | MAZ & ANTDOT
@@ -1716,7 +1675,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e84b5b4d-aa59-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-111034@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:BAILE DA JAPONESA 2027 | HIGH CLUB SÃO PAULO
@@ -1726,7 +1685,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/b0af5533-6622-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1958@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Ivete Sangalo no Ibirapuera: A La Sangalo - Ingressos com desconto
@@ -1737,7 +1696,7 @@ DESCRIPTION:Ingressos: https://bit.ly/a-la-sangalo\nDetalhes: https://wegoo
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110707@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Keinemusik Brasil 2027
@@ -1748,7 +1707,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/cebb506c-420a-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-442@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Illusionize apresenta Saturn em SP
@@ -1760,7 +1719,7 @@ DESCRIPTION:Line-up: Illusionize\nIngressos: https://saturn.ingresse.com/\n
 END:VEVENT
 BEGIN:VEVENT
 UID:zig-29780@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:ROOFTECH
@@ -1771,7 +1730,7 @@ DESCRIPTION:Ingressos (Zig): https://m.zig.tickets/evento/rooftech\nFonte:
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-41@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
 SUMMARY:Lollapalooza Brasil 2027: line-up\, ingressos e preços
@@ -1785,7 +1744,7 @@ DESCRIPTION:Line-up: Rüfüs Du Sol\, James Hype\, BLANCAh\, L_cio\, ZEDD\,
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-109874-20270409@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Gop Tun Festival 2027 (09/04)
@@ -1795,7 +1754,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e0312f35-77ef-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-109874-20270410@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Gop Tun Festival 2027 (10/04)
@@ -1805,7 +1764,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/e0312f35-77ef-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-225@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:Gop Tun Festival 2027 - Ingressos com desconto
@@ -1816,7 +1775,7 @@ DESCRIPTION:Line-up: Gop Tun DJs\, Nina Kraviz\nIngressos: https://wegoout.
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-1600@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270426
 SUMMARY:Bangers Open Air 2027
@@ -1828,7 +1787,7 @@ DESCRIPTION:Ingressos: https://buyticketbrasil.com/datas/bangersopenairbras
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-212@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270503
 SUMMARY:Tomorrowland Brasil 2027
@@ -1839,7 +1798,7 @@ DESCRIPTION:Ingressos: https://brasil.tomorrowland.com/pt/ingressos-pacotes
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-100631@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Euphoria Festival
@@ -1849,7 +1808,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/576a910c-7faa-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-109894-20270528@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:STAGE LOUNGE BY BACKSTAGE MIRANTE :: SÓ TRACK BOA 2027 (28/05)
@@ -1859,7 +1818,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/883576cb-8a41-4
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-109894-20270529@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:STAGE LOUNGE BY BACKSTAGE MIRANTE :: SÓ TRACK BOA 2027 (29/05)
@@ -1869,7 +1828,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/883576cb-8a41-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-269-20270528@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Só Track Boa 2027 São Paulo (28/05)
@@ -1881,7 +1840,7 @@ DESCRIPTION:Ingressos: https://www.ingresse.com/so-track-boa-2027\nDetalhes
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-269-20270529@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Só Track Boa 2027 São Paulo (29/05)
@@ -1893,7 +1852,7 @@ DESCRIPTION:Ingressos: https://www.ingresse.com/so-track-boa-2027\nDetalhes
 END:VEVENT
 BEGIN:VEVENT
 UID:ingresse-110842@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 SUMMARY:KOBOSIL ALL NIGHT LONG | 44 TOUR
@@ -1903,7 +1862,7 @@ DESCRIPTION:Ingressos (Ingresse): https://cart.ingresse.com/0f53dd54-ff70-4
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-991-20270904@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:The Town 2027 (04/09)
@@ -1914,7 +1873,7 @@ DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/the-town\nFonte: WeGo
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-991-20270905@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:The Town 2027 (05/09)
@@ -1925,7 +1884,7 @@ DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/the-town\nFonte: WeGo
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-991-20270906@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:The Town 2027 (06/09)
@@ -1936,7 +1895,7 @@ DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/the-town\nFonte: WeGo
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-991-20270911@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
 SUMMARY:The Town 2027 (11/09)
@@ -1947,7 +1906,7 @@ DESCRIPTION:Ingressos: https://wegoout.com.br/eventos/the-town\nFonte: WeGo
 END:VEVENT
 BEGIN:VEVENT
 UID:wegoout-991-20270912@radar-eletronica
-DTSTAMP:20270101T183959Z
+DTSTAMP:20270102T171318Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:The Town 2027 (12/09)
